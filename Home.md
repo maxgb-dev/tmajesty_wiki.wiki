@@ -11,8 +11,12 @@ Inviting a bot in a Discord Server is very simple, just to click the Invite web 
 
 After it has joined, TMajesty basically starting to monitor your channels for human activity like posting messages, reactions, delete message, posting thread ans so on (event/interaction). Take in mind that TMajesty discard all BOT interactions (i.e.: TMajesty do not automatically translate other BOT messages, translate it only after a human request). So, basically just consider TMajesty like an ear in your Discord server, ready to respond and interact when a specific know interaction happens and discard all other event/interaction.
 
-On the other side, TMajesty need to interface with translation services to do its work well. It don't use any kind of internal translation machine because is well know how this kind of solution leak in quality of translations. So stay away from Translation BOT that offer you free services, often they generate all bad quality translation. As you know, TMajesty use for its work 3 best-in-class translation services. They are all pay for use services and offer us, an then to you, the best quality on the market.
+On the other side, TMajesty need to interface with translation services to do its work well. It don't use any kind of internal/standalone translation engine because is well know how this kind of solutions leak in quality of translations. So stay away from Translation BOT that offer you free services, often they generate all bad quality translations. As you know, TMajesty use for its work 3 best-in-class translation engines. They are all pay for use services and offer us, an then to you, the best quality on the market.
 
 # Why quality and not free service? 💵
 
 > Do you want people of different languages to be able to pleasantly participate in your community and understand each other, or do you want them to leave your community like a rocket? 😅 
+
+# Trial phase and long term business model
+
+> TMajesty adopt a pay-for-use model based on translations chars, like all translation Engines that it use. So, ***THERE ISN'T any kind of monthly fee to the final user***. When you invite TMajesty in your Discord community for the first time, you can benefit of a ***TRIAL package of free 10.000 translation chars***.
