@@ -20,7 +20,7 @@ On the other side, to do its work well, TMajesty need to interact with translati
 
 # Why quality and not free service?
 
-> Do you want people of different languages to be able to pleasantly participate in your community and understand each other, or do you want them to leave your community like a rocket? 😅 
+> Do you want people of different languages to be able to enjoy and understand each other in your community, or do you want them to leave your community like a rocket? 😅 
 
 # Trial phase and long term business model
 
