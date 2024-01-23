@@ -14,7 +14,7 @@ Inviting a bot in a Discord Server is very simple, just to click the Invite web 
 
 After it has joined, TMajesty basically starting to monitor your channels for human activity like posting messages, reactions, delete message, posting thread ans so on (event/interaction). Take in mind that TMajesty discard all BOT interactions (i.e.: TMajesty do not automatically translate other BOT messages, translate it only after a human request). So, basically just consider TMajesty like an ear in your Discord server, ready to respond and interact when a specific know interaction happens and discard all other event/interaction.
 
-> ![TMajesty_schema](https://tmajesty.xyz/img/TMajesty_bot_schema.png)
+> ![TMajesty_schema](https://tmajesty.xyz/img/TMajesty_bot_schema_2.png)
 
 On the other side, to do its work well, TMajesty need to interact with translation engines. It don't use any kind of internal/standalone translation engine because is well know how this kind of solutions leak in quality of translations. So stay away from Translation BOT that offer you free services, often they generate all bad quality translations. As you know, TMajesty use for its work 3 best-in-class translation engines. They are all pay for use services and offer us, an then to you, the best quality on the market.
 
