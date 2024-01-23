@@ -16,9 +16,9 @@ After it has joined, TMajesty basically starting to monitor your channels for hu
 
 > ![TMajesty_schema](https://tmajesty.xyz/img/TMajesty_bot_schema.png)
 
-On the other side, TMajesty need to interface with translation services to do its work well. It don't use any kind of internal/standalone translation engine because is well know how this kind of solutions leak in quality of translations. So stay away from Translation BOT that offer you free services, often they generate all bad quality translations. As you know, TMajesty use for its work 3 best-in-class translation engines. They are all pay for use services and offer us, an then to you, the best quality on the market.
+On the other side, to do its work well, TMajesty need to interact with translation engines. It don't use any kind of internal/standalone translation engine because is well know how this kind of solutions leak in quality of translations. So stay away from Translation BOT that offer you free services, often they generate all bad quality translations. As you know, TMajesty use for its work 3 best-in-class translation engines. They are all pay for use services and offer us, an then to you, the best quality on the market.
 
-# Why quality and not free service? 💵
+# Why quality and not free service?
 
 > Do you want people of different languages to be able to pleasantly participate in your community and understand each other, or do you want them to leave your community like a rocket? 😅 
 
