@@ -7,7 +7,7 @@ Thank you for your patient!
 
 # How TMajesty work
 If you want to test and use TMaejsty, you need to invite it in your Discord server. This is the very first step to do!
-Inviting a bot in a Discord Server is very simple, just to click the Invite web Link and follow the instruction showed at video. Every Discord BOT has its specific Invite Link that define some parameters useful for configure it at Discord level after joining a server.
+Inviting a bot in a Discord Server is very simple, just to click the Invite web Link ( [Invite link of TMajesty](https://discord.com/api/oauth2/authorize?client_id=1011633031494246480&permissions=518416362560&scope=bot%20applications.commands) ) and follow the instruction showed at video. Every Discord BOT has its specific Invite Link that define some parameters needed by Discord to configure it after a joining was done.
 
 After it has joined, TMajesty basically starting to monitor your channels for human activity like posting messages, reactions, delete message, posting thread ans so on (event/interaction). Take in mind that TMajesty discard all BOT interactions (i.e.: TMajesty do not automatically translate other BOT messages, translate it only after a human request). So, basically just consider TMajesty like an ear in your Discord server, ready to respond and interact when a specific know interaction happens and discard all other event/interaction.
 
@@ -15,4 +15,4 @@ On the other side, TMajesty need to interface with translation services to do it
 
 # Why quality and not free service? 💵
 
-Do you want people of different languages to be able to pleasantly participate in your community and understand each other, or do you want them to leave your community like a rocket? 😅 
+> Do you want people of different languages to be able to pleasantly participate in your community and understand each other, or do you want them to leave your community like a rocket? 😅 
