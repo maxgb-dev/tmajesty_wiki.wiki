@@ -6,9 +6,9 @@
 
 # How TMajesty work
 
-If you want to test and use TMaejsty, you need to invite it in your Discord server. This is the very first step to do. 
+If you want to test and use TMajesty, you need to invite it in your Discord server. This is the very first step to do. 
 > [!IMPORTANT]
-> You need to have at least Admin role into the Discord server where you want to add TMajesty.
+> You need to have at least **Administrator role** into the Discord server where you want to add TMajesty.
 
 Inviting a bot in a Discord Server is very simple, just to click the Invite web Link ( [Invite link of TMajesty](https://discord.com/api/oauth2/authorize?client_id=1011633031494246480&permissions=518416362560&scope=bot%20applications.commands) ) and follow the instruction showed at video. Every Discord BOT has its specific Invite Link that define some parameters needed by Discord to configure it after a joining was done.
 
