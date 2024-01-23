@@ -6,7 +6,7 @@ So we can classify it in two main type:
 * Admin commands (only visible to Admin)
 * Member commands (visible also di Members)
 
-| Command | Description | Admin level | Members level |
+| Command | Description | Admin command | Members command |
 | --- | --- | --- | --- |
 | `/help` | List all *new or modified* files | x | x |
 | `/checkvote` | Show file differences that **haven't been** staged | x | x |
