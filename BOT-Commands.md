@@ -6,7 +6,7 @@ So we can classify it in two main type:
 * Admin commands (only visible to Admin)
 * Member commands (visible also di Members)
 
-| Command | Description | Admin command | Members command |
+| Command | Description | Admin | Members |
 | :------- | :--- | :-: | :-: |
 | `/help` | Help for TMajesty configuration | x | x |
 | `/checkvote` | Command to check a Botlist vote and then reedem a chars giveaway | x | x |
