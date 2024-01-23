@@ -2,4 +2,5 @@
 ![TMajesty](https://tmajesty.xyz/img/tmajesty_ico.png)
 
 
-Be patient, we are working on it! It will be ready soon !
+This wiki is currently work in progress. Content may be missing or inaccurate.
+Thank you for your patient!
