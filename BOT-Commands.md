@@ -3,8 +3,8 @@
 TMajesty support "slash" style command. Some commands are visible only to Admin, and some else are public and visible to all members of Discord server. 
 So we can classify it in two main type:
 
-* Admin commands (only visible to Admin)
-* Member commands (visible also di Members)
+* **Admin commands** (only visible to Admin)
+* **Member commands** (visible also di Members)
 
 | Command | Description | Admin | Members |
 | :------- | :--- | :-: | :-: |
