@@ -24,10 +24,15 @@ Admin commands:
 * /setup auto-channel
 * /setup auto-off-channel
 * /set-member-natural
-* /set-natural
 * /ping
 * /load-package
 * /languages
 * /help
+
+```
+Members commands:
+```
+* /set-natural
 * /checkvote
+* /help
 ```
