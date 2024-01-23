@@ -30,6 +30,4 @@ Admin commands:
 * /languages
 * /help
 * /checkvote
-
-
-
+```
