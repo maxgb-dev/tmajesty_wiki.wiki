@@ -8,7 +8,7 @@ So we can classify it in two main type:
 
 | Command | Description | Admin command | Members command |
 | --- | --- | --- | --- |
-| `/help` | List all *new or modified* files | x | x |
+| `/help` | Help for TMajesty configuration | x | x |
 | `/checkvote` | Show file differences that **haven't been** staged | x | x |
 | `/set-natural` | Show file differences that **haven't been** staged | x | x |
 | `/stats` | Show file differences that **haven't been** staged | x | - |
@@ -30,5 +30,5 @@ So we can classify it in two main type:
 | `/set-member-natural` | Show file differences that **haven't been** staged | x | - |
 | `/ping` | Show file differences that **haven't been** staged | x | - |
 | `/load-package` | Show file differences that **haven't been** staged | x | - |
-| `/languages` | Show file differences that **haven't been** staged | x | - |
+| `/languages` | Show all supported Languages | x | - |
 
