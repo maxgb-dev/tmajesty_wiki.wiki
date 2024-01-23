@@ -20,3 +20,9 @@ On the other side, TMajesty need to interface with translation services to do it
 # Trial phase and long term business model
 
 > TMajesty adopt a pay-for-use model based on translations chars, like all translation Engines that it use. So, ***THERE ISN'T any kind of monthly fee to the final user***. When you invite TMajesty in your Discord community for the first time, you can benefit of a ***TRIAL package of free 10.000 translation chars***.
+
+Basically the charging will be done by source message length. For example:
+
+> *"Hello dude welcome onboard"* -> "Ciao amico benvenuto a bordo"
+
+When TMajesty translate this phrase from english to italian it charge a total of 26 chars: the length of source message. Emoji and other kind of tags is not take in count in charging phase. Before translating a message TMajesty analyze and make an accurate parsing of it to avoid counting errors. We are quite confident of it that unlike others BOT, ***TMajesty show you always a real-time usage statstics***.
