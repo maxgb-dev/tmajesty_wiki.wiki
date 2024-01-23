@@ -19,7 +19,7 @@ On the other side, TMajesty need to interface with translation services to do it
 
 # Trial phase and long term business model
 
-> TMajesty adopt a pay-for-use model based on translations chars, like all translation Engines that it use. So, ***THERE ISN'T any kind of monthly fee to the final user***. When you invite TMajesty in your Discord community for the first time, you can benefit of a ***TRIAL package of free 10.000 translation chars***.
+TMajesty adopt a pay-for-use model based on translations chars, like all translation Engines that it use. So, ***THERE ISN'T any kind of monthly fee to the final user***. When you invite TMajesty in your Discord community for the first time, you can benefit of a ***TRIAL package of free 10.000 translation chars***.
 
 Basically the charging will be done by source message length. For example:
 
