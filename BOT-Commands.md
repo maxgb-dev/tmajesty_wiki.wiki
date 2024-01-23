@@ -1,38 +1,34 @@
 # BOT Commands
 
-TMajesty support "slash" style command. Some commands are visible only to Admin, and some else are public and visible to all members of Discord server. So we can classify it in two main type:
+TMajesty support "slash" style command. Some commands are visible only to Admin, and some else are public and visible to all members of Discord server. 
+So we can classify it in two main type:
 
-* Admin commands
-* Member commands
+* Admin commands (only visible to Admin)
+* Member commands (visible also di Members)
 
-Admin commands:
-```
-* /stats
-* /setup wipe
-* /setup translate
-* /setup threshold
-* /setup ring
-* /setup limits
-* /setup language
-* /setup flag-style
-* /setup flag
-* /setup engine
-* /setup cluster
-* /setup channel
-* /setup auto-user
-* /setup auto-off-user
-* /setup auto-channel
-* /setup auto-off-channel
-* /set-member-natural
-* /ping
-* /load-package
-* /languages
-* /help
+| Command | Description | Admin level | Members level |
+| --- | --- | --- | --- |
+| `/help` | List all *new or modified* files | x | x |
+| `/checkvote` | Show file differences that **haven't been** staged | x | x |
+| `/set-natural` | Show file differences that **haven't been** staged | x | x |
+| `/stats` | Show file differences that **haven't been** staged | x | - |
+| `/setup wipe` | Show file differences that **haven't been** staged | x | - |
+| `/setup translate` | Show file differences that **haven't been** staged | x | - |
+| `/setup threshold` | Show file differences that **haven't been** staged | x | - |
+| `/setup ring` | Show file differences that **haven't been** staged | x | - |
+| `/setup limits` | Show file differences that **haven't been** staged | x | - |
+| `/setup language` | Show file differences that **haven't been** staged | x | - |
+| `/setup flag-style` | Show file differences that **haven't been** staged | x | - |
+| `/setup flag` | Show file differences that **haven't been** staged | x | - |
+| `/setup engine` | Show file differences that **haven't been** staged | x | - |
+| `/setup cluster` | Show file differences that **haven't been** staged | x | - |
+| `/setup channel` | Show file differences that **haven't been** staged | x | - |
+| `/setup auto-user` | Show file differences that **haven't been** staged | x | - |
+| `/setup auto-off-user` | Show file differences that **haven't been** staged | x | - |
+| `/setup auto-channel` | Show file differences that **haven't been** staged | x | - |
+| `/setup auto-off-channel` | Show file differences that **haven't been** staged | x | - |
+| `/set-member-natural` | Show file differences that **haven't been** staged | x | - |
+| `/ping` | Show file differences that **haven't been** staged | x | - |
+| `/load-package` | Show file differences that **haven't been** staged | x | - |
+| `/languages` | Show file differences that **haven't been** staged | x | - |
 
-```
-Members commands:
-```
-* /set-natural
-* /checkvote
-* /help
-```
