@@ -35,5 +35,5 @@ When TMajesty translate this phrase from english to italian it charge a total of
 > [!NOTE]
 > Emoji and other kind of tags like Discord mentions is not take in count in charging phase. Before translating a message TMajesty analyze and make an accurate parsing of it to avoid counting errors. 
 
-We are quite confident of it that unlike others BOT, ***TMajesty always show you a real-time usage statistics***. 
+We are quite confident of this parsing that unlike others BOT, ***TMajesty always show you a real-time usage statistics***. 
 > ![TMajesty_stats](https://tmajesty.xyz/img/bot_statistics_example_2.png)
