@@ -11,7 +11,7 @@ This is the basic mode of translation that you will be able to mix according to 
 * Clusters Channels auto-translation
 * Natural Language translation
 
-### Flag Translation
+## Flag translation
 
 This is the most common used function in a translation bot. This is based on the reaction by a member to a message. Just to react to a message that we want to translate with Flag Nation and TMajesty interact responding with a new message that contains the translation of original message content in the Flag Nation language. 
 
