@@ -9,15 +9,16 @@ TMajesty support all main languages at worldwide level. Anyway if you need some 
 | `Arabic` | 🇸🇦  | 
 | `Bengali` | 🇮🇳 | 
 | `Bulgarian` | 🇧🇬 | 
-| `Bulgarian` | 🇧🇬 | 
-| `Bulgarian` | 🇧🇬 | 
-| `Bulgarian` | 🇧🇬 | 
-| `Bulgarian` | 🇧🇬 | 
-| `Bulgarian` | 🇧🇬 | 
+| `Chinese (Simplified)` | 🇨🇳 | 
+| `Chinese (Traditional)` | 🇹🇼 🇭🇰 | 
+| `Croatian` | 🇭🇷 | 
+| `Czech` | 🇨🇿 | 
+| `Danish` | 🇩🇰 | 
+| `Dutch` | 🇳🇱 | 
+| `English` | 🇬🇧 🇺🇸 | 
+| `German` | :de: |
 
-
-| `English` | :gb: :us:| 
-| `German` | :de: | 
+ 
 | `Italian` | :it: | 
 | `French` | :fr: | 
 | `Espanol` | :es: | 
