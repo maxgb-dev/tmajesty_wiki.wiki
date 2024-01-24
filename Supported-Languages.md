@@ -5,5 +5,8 @@ TMajesty support all main languages at worldwide level. Anyway if you need some 
 
 | Language | Flag supported |
 | :------- | :---: | 
-| `English` | 🇬🇧 🇺🇸 | 
-| `German` | 🇩🇪 | 
+| `English` | :gb: :uk:| 
+| `German` | :de: | 
+| `Italian` | :it: | 
+| `French` | :fr: | 
+| `Espanol` | :es: | 
