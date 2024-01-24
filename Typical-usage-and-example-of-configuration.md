@@ -40,11 +40,15 @@ Let's see an example:
 
 This mode activate an auto translation feature for the selected user. So, any time the user that have this function activated write a message, TMajesty translate it to the selected target language.
 
-| Syntax      | Option User | Option Language List 1 | Option Language List 2 | Forced |
+| Syntax      | Option User | Option Language List 1 | Option Language List 2 | Forced (optional)|
 | :---        |    :----:   | :----: | :----: | :----: |
 |```/setup auto-user``` | ```<user>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| ```Yes or No``` |
 
-To deactivate this feature at a user, just to type this command:
+> [!TIP]
+> **Forced** optional parameter should be used to tell TMajesty if all message of the user must be always translated to target language or do not translate it if source language is equal to target. This is very usefull because users often try to write message also in target language (they want to learn language) so TMajesty avoid to duplicate a message that should be already understand from readers.
+
+
+To deactivate this feature for a user, just to type this command:
 
 | Syntax      | Option User | 
 | :---        |    :----:   | 
