@@ -4,8 +4,8 @@ TMajesty supports a wide type of configuration that it should satisfy every kind
 This is the basic mode of translation that you will be able to mix according to your needs:
 
 * [Flag translation](/maxgb-dev/tmajesty_wiki/wiki/Typical-usage-and-example-of-configuration#flag-translation)
-* [Auto-Translation at user level (server wide)](#auto-translation-at-user-level-server-wide)
-* [Auto-Translation at role level (server wide)](#auto-translation-at-role-level-server-wide)
+* [Auto-Translation at User level (server wide)](#auto-translation-at-user-level-server-wide)
+* [Auto-Translation at Role level (server wide)](#auto-translation-at-role-level-server-wide)
 * Auto-Translation at Channel level
 * Synched Channels auto-translation
 * Clusters Channels auto-translation
@@ -36,7 +36,7 @@ Let's see an example:
 |```/setup flag-style``` | Simple |```
 |```/setup flag-style``` | Default |```
 
-## Auto-Translation at user level (server wide)
+## Auto-Translation at User level (server wide)
 
 This method activates an automatic translation feature for the selected user. So every time the user who has this feature enabled writes a message, TMajesty will translate it into the selected target language. This mode is active for users at serverwide level.
 
