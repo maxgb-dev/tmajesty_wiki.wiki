@@ -70,4 +70,8 @@ There is no specific command to activate this auto-translation mode, just to cre
 
 Let's explain with an example:
 
-> We have 200 members in our server but 60 of it are Chinese an then we need to translate them to English because our server has this language as preferred.
+> We have 200 members in our server but 60 of these are of Chinese origin an then we need to translate all of them to English because our server has this language as preferred. We need this kind of translation in all channels.
+
+Well, we can use this mode and then we are going to create a special role like this:
+
+```tmajesty-auto-en``` where "en" represent the language target code (English)
