@@ -17,4 +17,8 @@ This is the basic mode of translation that you will be able to mix according to 
 
 ![Flag_simple](https://tmajesty.xyz/img/flag_simple.png)
 > [!NOTE]
-> This is a Flag Translation by a simple style template
+> This is a Flag Translation with a simple style template
+
+![Flag_simple](https://tmajesty.xyz/img/flag_default.png)
+> [!NOTE]
+> This one adopt the Default style that as you can see has more enrichment like link to original message (Jump to message) and other info about wich user have requested the translation
