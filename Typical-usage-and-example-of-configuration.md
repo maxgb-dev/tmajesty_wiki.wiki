@@ -25,6 +25,7 @@ Let's see an example:
 
 > [!TIP]
 > You can choice what kind of template TMajesty must use in all Flag translations by this command:
+
 | Syntax      | Description | Test Text     |
 | :---        |    :----:   |          ---: |
 ```/setup flag-style Simple```
