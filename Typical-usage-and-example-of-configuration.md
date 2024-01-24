@@ -22,10 +22,9 @@ Let's see an example:
 
 ![Flag_simple](https://tmajesty.xyz/img/flag_standard.png)
 > This one adopt the default standard style that has more enrichment like link to original message (**Jump to original message!**) and other info about wich user have requested the translation and who is the author of original message.
-
+```
 > [!TIP]
 > You can choice what kind of template TMajesty must use in all Flag translations by this command:
-```
-/setup flag-style: **Simple**
-/setup flag-style: **Default**
+/setup flag-style: Simple
+/setup flag-style: Default
 ```
