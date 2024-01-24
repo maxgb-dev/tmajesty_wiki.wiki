@@ -45,7 +45,7 @@ This mode activate an auto translation feature for the selected user. So, any ti
 |```/setup auto-user``` | ```<user>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| ```Yes or No``` |
 
 > [!TIP]
-> **Forced** optional parameter should be used to tell TMajesty if all message of the user must be always translated to target language or do not translate it if source language is equal to target. This is very usefull because users often try to write message also in target language (they want to learn language) so TMajesty avoid to duplicate a message that should be already understand from readers.
+> ***Forced*** optional parameter should be used to tell TMajesty if all messages of the user must always be translated to target language or not to translate them if source language is equal to target language. This is very usefull because users often try to write message also in target language (they want to learn language), so TMajesty avoid to duplicate a message that should be already understood by readers.
 
 
 To deactivate this feature for a user, just to type this command:
