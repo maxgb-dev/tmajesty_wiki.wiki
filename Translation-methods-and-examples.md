@@ -61,8 +61,13 @@ To deactivate this feature for a user, just to type this command:
 
 ## Auto-Translation at Role level (server wide)
 
-This method activates an automatic translation feature for all the user that they have a special Role. So every time a user who is member of a special Role write a message, TMajesty will translate it into the selected target language. This mode is active for users at serverwide level.
+This method activates an automatic translation feature for all the user that they are members of a special Role. So every time these kind of users write a message, TMajesty will translate it into the defined target language. This mode is active for users at serverwide level.
 
 > [!NOTE]
 > Everytime that you read here ***"..at serverwide level.."***, it means that action/translation will be done in all channels where TMajesty has the right permissions to do it (i.e.: View channel, Send message ...)
 
+There is no specific command to activate this auto-translation mode, just to create a Role in you server with a special syntax and add the users that we want TMajesty translate, into it. 
+
+Let's explain with an example:
+
+> We have 200 members in our server but 60 of it are Chinese an then we need to translate them to English because our server has this language as preferred.
