@@ -14,10 +14,10 @@ TMajesty support all main languages at worldwide level. Anyway if you need some 
 | `Croatian` | 🇭🇷 | | `Latvian` | 🇱🇻 | 
 | `Czech` | 🇨🇿 | | `Lithuanian` | 🇱🇹 | 
 | `Danish` | 🇩🇰 | | `Persian` | 🇮🇷 🇹🇯 🇦🇫 🇺🇿 | 
-| `Dutch` | 🇳🇱 | 
-| `English` | 🇬🇧 🇺🇸 | 
-| `Espanol` | 🇪🇸 | 
-| `Estonian` | 🇪🇪 | 
+| `Dutch` | 🇳🇱 | | `Polish` | 🇵🇱 | 
+| `English` | 🇬🇧 🇺🇸 | | `Portuguese` | 🇵🇹 | 
+| `Espanol` | 🇪🇸 | | `Romanian` | 🇷🇴 | 
+| `Estonian` | 🇪🇪 | | `Russian` | 🇵🇱 | 
 | `Finnish` | 🇫🇮 | 
 | `French` | 🇫🇷 | 
 | `German` | 🇩🇪 |
