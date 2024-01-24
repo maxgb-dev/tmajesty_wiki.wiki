@@ -13,7 +13,7 @@ TMajesty support all main languages at worldwide level. Anyway if you need some 
 | `Chinese (Traditional)` | 🇹🇼 🇭🇰 | | `Korean` | 🇰🇷 | 
 | `Croatian` | 🇭🇷 | | `Latvian` | 🇱🇻 | 
 | `Czech` | 🇨🇿 | | `Lithuanian` | 🇱🇹 | 
-| `Danish` | 🇩🇰 | 
+| `Danish` | 🇩🇰 | | `Persian` | 🇮🇷 🇹🇯 🇦🇫 🇺🇿 | 
 | `Dutch` | 🇳🇱 | 
 | `English` | 🇬🇧 🇺🇸 | 
 | `Espanol` | 🇪🇸 | 
