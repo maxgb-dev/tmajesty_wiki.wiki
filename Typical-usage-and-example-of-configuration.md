@@ -3,7 +3,7 @@
 TMajesty supports a wide type of configuration that it should satisfy every kind of needed. 
 This is the basic mode of translation that you will be able to mix according to your needs:
 
-* [Flag translation](#Flag)
+* [Flag translation](/maxgb-dev/tmajesty_wiki/wiki/Typical-usage-and-example-of-configuration#flag-translation)
 * Auto-Translation at user level (server wide)
 * Auto-Translation at role level (server wide)
 * Auto-Translation at Channel level
