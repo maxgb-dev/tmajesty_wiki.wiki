@@ -41,7 +41,7 @@ Let's see an example:
 This mode activate an auto translation feature for the selected user. So, any time the user that have this function activated write a message, TMajesty translate it to the selected target language. This mode is active for user at serverwide level.
 
 > [!NOTE]
-> Everytime that you read ***"..at serverwide level.."***, it means that action/translation will be done in all channels where TMajesty has the right permissions.
+> Everytime that you read here ***"..at serverwide level.."***, it means that action/translation will be done in all channels where TMajesty has the right permissions to do it (i.e.: View channel, Send message ...)
 
 | Syntax      | Option User | Option Language List 1 | Option Language List 2 | Forced (optional)|
 | :---        |    :----:   | :----: | :----: | :----: |
