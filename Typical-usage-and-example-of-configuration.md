@@ -23,7 +23,7 @@ Let's see an example:
 > This is a Flag Translation with a simple style template
 
 <p align="left">
-<img width="40%" height="40%" src="https://tmajesty.xyz/img/flag_standard.png">
+<img width="40%" height="40%" src="https://tmajesty.xyz/img/flag_standard.png" style="border-radius:50%">
 </p>
 
 > This one adopt the default standard style that has more enrichment like link to original message (**Jump to original message!**) and other info about wich user have requested the translation and who is the author of original message.
