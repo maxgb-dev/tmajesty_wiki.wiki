@@ -5,7 +5,11 @@ TMajesty support all main languages at worldwide level. Anyway if you need some 
 
 | Language | Flag supported |
 | :------- | :---: | 
-| `English` | :gb: :uk:| 
+| `Albanian` | :sq:| 
+| `Arabic` | :ar: | 
+| `Bengali` | :bn:| 
+| `Bulgarian` | :bg:| 
+| `English` | :gb: :us:| 
 | `German` | :de: | 
 | `Italian` | :it: | 
 | `French` | :fr: | 
