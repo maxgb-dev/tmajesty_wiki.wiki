@@ -17,13 +17,13 @@ This is the most common used function in a translation bot. This is based on the
 
 Let's see an example:
 <p align="left">
-<img width="40%" height="40%" src="https://tmajesty.xyz/img/flag_simple.png" style="border: 2px solid  gray;">
+<img width="40%" height="40%" src="https://tmajesty.xyz/img/flag_simple.png" style="border: 2px">
 </p>
 
 > This is a Flag Translation with a simple style template
 
 <p align="left">
-<img width="40%" height="40%" src="https://tmajesty.xyz/img/flag_standard.png" style="border-radius:50%">
+<img width="40%" height="40%" src="https://tmajesty.xyz/img/flag_standard.png">
 </p>
 
 > This one adopt the default standard style that has more enrichment like link to original message (**Jump to original message!**) and other info about wich user have requested the translation and who is the author of original message.
