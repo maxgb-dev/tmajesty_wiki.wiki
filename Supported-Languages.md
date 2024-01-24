@@ -5,23 +5,33 @@ TMajesty support all main languages at worldwide level. Anyway if you need some 
 
 | Language | Flag supported |  | Language | Flag supported |
 | :------- | :---: | - | :------- | :---: |
-| `Albanian` | 🇦🇱 | | `Hindi` | 🇮🇳 | 
-| `Arabic` | 🇸🇦  | | `Hungarian` | 🇭🇺 | 
-| `Bengali` | 🇮🇳 | | `Indonesian` | 🇮🇩 |
-| `Bulgarian` | 🇧🇬 | | `Italian` | 🇮🇹 |
-| `Chinese (Simplified)` | 🇨🇳 | | `Japanese` | 🇯🇵 | 
-| `Chinese (Traditional)` | 🇹🇼 🇭🇰 | | `Korean` | 🇰🇷 | 
-| `Croatian` | 🇭🇷 | | `Latvian` | 🇱🇻 | 
-| `Czech` | 🇨🇿 | | `Lithuanian` | 🇱🇹 | 
-| `Danish` | 🇩🇰 | | `Persian` | 🇮🇷 🇹🇯 🇦🇫 🇺🇿 | 
-| `Dutch` | 🇳🇱 | | `Polish` | 🇵🇱 | 
-| `English` | 🇬🇧 🇺🇸 | | `Portuguese` | 🇵🇹 | 
-| `Espanol` | 🇪🇸 | | `Romanian` | 🇷🇴 | 
-| `Estonian` | 🇪🇪 | | `Russian` | 🇵🇱 | 
+| `Albanian` | 🇦🇱 | | `Persian` | 🇮🇷 🇹🇯 🇦🇫 🇺🇿 | 
+| `Arabic` | 🇸🇦  | | `Polish` | 🇵🇱 | 
+| `Bengali` | 🇮🇳 | | `Portuguese` | 🇵🇹 | 
+| `Bulgarian` | 🇧🇬 | | `Romanian` | 🇷🇴 | 
+| `Chinese (Simplified)` | 🇨🇳 | | `Russian` | 🇷🇺 | 
+| `Chinese (Traditional)` | 🇹🇼 🇭🇰 | | `Slovak` | 🇸🇰 | 
+| `Croatian` | 🇭🇷 | | `Slovenian` | 🇸🇮 |
+| `Czech` | 🇨🇿 | | `Swedish` | 🇸🇪 |
+| `Danish` | 🇩🇰 | | `Turkish` | 🇹🇷 |
+| `Dutch` | 🇳🇱 |  | `Ukranian` | 🇺🇦 |
+| `English` | 🇬🇧 🇺🇸 | | `Vietnamese` | 🇻🇳 |
+| `Espanol` | 🇪🇸 | 
+| `Estonian` | 🇪🇪 | 
 | `Finnish` | 🇫🇮 | 
 | `French` | 🇫🇷 | 
-| `German` | 🇩🇪 |
+| `German` | 🇩🇪 | 
 | `Greek` | 🇬🇷 | 
+| `Hindi` | 🇮🇳 | 
+| `Hungarian` | 🇭🇺 | 
+| `Indonesian` | 🇮🇩 |
+| `Italian` | 🇮🇹 |
+| `Japanese` | 🇯🇵 | 
+| `Korean` | 🇰🇷 | 
+| `Latvian` | 🇱🇻 | 
+| `Lithuanian` | 🇱🇹 | 
+
+
 
 
 
