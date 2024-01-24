@@ -17,7 +17,7 @@ This is the most common used function in a translation bot. This is based on the
 
 Let's see an example:
 <p align="left">
-<img width="40%" height="40%" src="https://tmajesty.xyz/img/flag_simple.png">
+<kbd> <img width="40%" height="40%" src="https://tmajesty.xyz/img/flag_simple.png"> </kbd>
 </p>
 
 > This is a Flag Translation with a simple style template
