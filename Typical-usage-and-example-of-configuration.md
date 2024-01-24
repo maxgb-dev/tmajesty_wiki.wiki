@@ -17,16 +17,16 @@ This is the most common used function in a translation bot. This is based on the
 
 Let's see an example:
 <p align="left">
-<img width="30%" height="30%" src="https://tmajesty.xyz/img/flag_simple.png">
+<img width="40%" height="40%" src="https://tmajesty.xyz/img/flag_simple.png">
 </p>
 
-This is a Flag Translation with a simple style template
+> This is a Flag Translation with a simple style template
 
 <p align="left">
-<img width="30%" height="30%" src="https://tmajesty.xyz/img/flag_standard.png">
+<img width="40%" height="40%" src="https://tmajesty.xyz/img/flag_standard.png">
 </p>
 
-This one adopt the default standard style that has more enrichment like link to original message (**Jump to original message!**) and other info about wich user have requested the translation and who is the author of original message.
+> This one adopt the default standard style that has more enrichment like link to original message (**Jump to original message!**) and other info about wich user have requested the translation and who is the author of original message.
 
 > [!TIP]
 > You can choice what kind of template TMajesty must use in all Flag translations by this command:
