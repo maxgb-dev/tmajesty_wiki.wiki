@@ -16,14 +16,16 @@ This is the basic mode of translation that you will be able to mix according to 
 This is the most common used function in a translation bot. This is based on the reaction by a member to a message. Just to react to a message that we want to translate with Flag Nation and TMajesty interact responding with a new message that contains the translation of original message content in the Flag Nation language. 
 
 Let's see an example:
+<p align="left">
+<img width="30%" height="30%" src="https://tmajesty.xyz/img/flag_simple.png">
+</p>
 
-<img align="left" width="40%" height="40%" src="https://tmajesty.xyz/img/flag_simple.png">
-This is a Flag Translation with a simple style template
+> This is a Flag Translation with a simple style template
 
-
-<img align="left" width="40%" height="40%" src="https://tmajesty.xyz/img/flag_standard.png">
+<p align="left">
+<img width="30%" height="30%" src="https://tmajesty.xyz/img/flag_standard.png">
+</p>
 This one adopt the default standard style that has more enrichment like link to original message (**Jump to original message!**) and other info about wich user have requested the translation and who is the author of original message.
-
 
 > [!TIP]
 > You can choice what kind of template TMajesty must use in all Flag translations by this command:
