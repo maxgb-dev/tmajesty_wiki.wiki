@@ -34,7 +34,7 @@ TMajesty support all main languages at worldwide level. Anyway if you need some 
 
 
 > [!NOTE]
-> Some translation engines do not support some combinations of `source language' <-> `target language'. In this case, TMajesty will automatically and completely transparently manage the transition to an engine that does support the combination of `language source` <> `language target`. In any case, the preferred engine selected by the Admin will always remain the main engine that TMajesty will try to use.
+> Some translation engines do not support some combinations of `source language` <-> `target language`. In this case, TMajesty will automatically and completely transparently manage the transition to an engine that does support the combination of `language source` <> `language target`. In any case, the preferred engine selected by the Admin will always remain the main engine that TMajesty will try to use.
 
 
 
