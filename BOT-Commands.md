@@ -8,9 +8,9 @@ So we can classify it in two main type:
 
 | Command | Description | Admin | Members |
 | :------- | :--- | :-: | :-: |
-| [`/help`](#Command: /help) | Help for TMajesty configuration | x | x |
-| `/checkvote` | Command to check a Botlist vote and then reedem a chars giveaway | x | x |
-| `/set-natural` | Members command to set themselves a Natural Language | x | x |
+| [`/help`](#help) | Help for TMajesty configuration | x | x |
+| [`/checkvote`](#checkvote) | Command to check a Botlist vote and then reedem a chars giveaway | x | x |
+| [`/set-natural`](#set-natural) | Members command to set themselves a Natural Language | x | x |
 | `/stats` | Show statistics and config Panel of TMajesty | x | - |
 | `/setup wipe` | Clear a specific Channel/Cluster config or Clear all config | x | - |
 | `/setup translate` | Enable/Disable translation at server-wide | x | - |
@@ -32,6 +32,12 @@ So we can classify it in two main type:
 | `/load-package` | Load a new chars package by reedem code | x | - |
 | `/languages` | Show all supported Languages | x | - |
 
-### Command: /help
+### /help
 
 This command show you a mini help about the main possible use case of TMajesty
+
+### /checkvote
+
+### /set-natural
+
+
