@@ -32,6 +32,6 @@ So we can classify it in two main type:
 | `/load-package` | Load a new chars package by reedem code | x | - |
 | `/languages` | Show all supported Languages | x | - |
 
-###/help
+### /help
 
 This command show you a mini help about the main possible use case of TMajesty
