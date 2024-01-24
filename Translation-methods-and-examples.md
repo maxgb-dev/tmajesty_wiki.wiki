@@ -38,7 +38,7 @@ Let's see an example:
 
 ## Auto-Translation at user level (server wide)
 
-This mode activate an auto translation feature for the selected user. So, any time the user that have this function activated write a message, TMajesty translate it to the selected target language. This mode is active for user at serverwide level.
+This method activates an automatic translation feature for the selected user. So every time the user who has this feature enabled writes a message, TMajesty will translate it into the selected target language. This mode is active for users at serverwide level.
 
 > [!NOTE]
 > Everytime that you read here ***"..at serverwide level.."***, it means that action/translation will be done in all channels where TMajesty has the right permissions to do it (i.e.: View channel, Send message ...)
@@ -58,3 +58,11 @@ To deactivate this feature for a user, just to type this command:
 | Syntax      | Option User | 
 | :---        |    :----:   | 
 |```/setup auto-off-user``` | ```<user>``` |
+
+## Auto-Translation at Role level (server wide)
+
+This method activates an automatic translation feature for all the user that they have a special Role. So every time a user who is member of a special Role write a message, TMajesty will translate it into the selected target language. This mode is active for users at serverwide level.
+
+> [!NOTE]
+> Everytime that you read here ***"..at serverwide level.."***, it means that action/translation will be done in all channels where TMajesty has the right permissions to do it (i.e.: View channel, Send message ...)
+
