@@ -21,6 +21,9 @@ Let's see an example:
 > This is a Flag Translation with a simple style template
 
 ![Flag_simple](https://tmajesty.xyz/img/flag_standard.png)
+
+
+<img align="left" width="100" height="100" src="https://tmajesty.xyz/img/flag_standard.png">
 > This one adopt the default standard style that has more enrichment like link to original message (**Jump to original message!**) and other info about wich user have requested the translation and who is the author of original message.
 
 > [!TIP]
