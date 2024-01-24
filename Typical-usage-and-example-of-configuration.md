@@ -14,3 +14,7 @@ This is the basic mode of translation that you will be able to mix according to 
 ### Flag Translation
 
 > This is the most common used function in a translation bot. This is based on the reaction by a member to a message. Just to react to a message that we want to translate with Flag Nation and TMajesty interact responding with a new message that contains the translation in the Flag Nation language of the original message. 
+
+![Flag_simple](https://tmajesty.xyz/img/flag_simple.png)
+> [!NOTE]
+> This is a Flag Translation by a simple style template
