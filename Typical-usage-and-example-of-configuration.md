@@ -28,5 +28,5 @@ Let's see an example:
 
 | Syntax      | Option |
 | :---        |    :----:   |
-|```/setup flag-style | Simple |```
-|```/setup flag-style | Default |```
+|```/setup flag-style``` | Simple |```
+|```/setup flag-style``` | Default |```
