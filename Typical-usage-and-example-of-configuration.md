@@ -40,7 +40,7 @@ Let's see an example:
 
 This mode activate an auto translation feature for the selected user. So, any time the user that have this function activated write a message, TMajesty translate it to the selected target language.
 
-| Syntax      | Option User | Option Language List 1 | Option Language List 2 |
-| :---        |    :----:   | :----: | :----: |
-|```/setup auto-user``` | ```<user>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```|
+| Syntax      | Option User | Option Language List 1 | Option Language List 2 | Forced |
+| :---        |    :----:   | :----: | :----: | :----: |
+|```/setup auto-user``` | ```<user>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| ```Yes or No``` |
 
