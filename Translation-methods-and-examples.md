@@ -50,7 +50,7 @@ This method activates an automatic translation feature for the selected user. So
 > [!TIP]
 > ***Forced (optional)*** parameter should be used to tell TMajesty if all messages of the user must always be translated to target language [**Forced = Yes**] or not to translate them if source language is equal to target language [**Forced = No**]. This is very usefull because users often try to write messages also in target language (they want to learn language), so TMajesty avoid to duplicate a message that should be already understood by readers.
 
-> [!NOTE]
+> [!NOTE](#forced-no)
 > Take in mind that with **Forced option set to No**, TMajesty need always try to translate the source message to identify the language source. Then chars charging is always done. **On the other side, the channels will be more clean to the readers and this could be very useful in high traffic channels**.
 
 To deactivate this feature for a user, just to type this command:
@@ -75,3 +75,8 @@ Let's explain with an example:
 Well, we can use this mode and then we are going to create a special role like this:
 
 ```tmajesty-auto-en``` where "en" represent the language target code (English)
+
+Then just to add all Chinese users to this Role so when TMajesty intercept their messages and verify their Role, it understand that the messages must be translated to english.
+
+> [!NOTE]
+> This translation mode has an implicit option ***Forced = No*** and then with referring to example above, if user write a message directly in English, TMajesty do not post the translation message. ([Please refer to this Note](#forced-no))
