@@ -20,8 +20,10 @@ Let's see an example:
 <img align="left" width="40%" height="40%" src="https://tmajesty.xyz/img/flag_simple.png">
 This is a Flag Translation with a simple style template
 
+
 <img align="left" width="40%" height="40%" src="https://tmajesty.xyz/img/flag_standard.png">
 This one adopt the default standard style that has more enrichment like link to original message (**Jump to original message!**) and other info about wich user have requested the translation and who is the author of original message.
+
 
 > [!TIP]
 > You can choice what kind of template TMajesty must use in all Flag translations by this command:
