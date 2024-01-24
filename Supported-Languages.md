@@ -5,14 +5,14 @@ TMajesty support all main languages at worldwide level. Anyway if you need some 
 
 | Language | Flag supported |  | Language | Flag supported |
 | :------- | :---: | - | :------- | :---: |
-| `Albanian` | 🇦🇱 | | `Indonesian` | 🇮🇩 |
-| `Arabic` | 🇸🇦  | | `Italian` | 🇮🇹 |
-| `Bengali` | 🇮🇳 | 
-| `Bulgarian` | 🇧🇬 | 
-| `Chinese (Simplified)` | 🇨🇳 | 
-| `Chinese (Traditional)` | 🇹🇼 🇭🇰 | 
-| `Croatian` | 🇭🇷 | 
-| `Czech` | 🇨🇿 | 
+| `Albanian` | 🇦🇱 | | `Hindi` | 🇮🇳 | 
+| `Arabic` | 🇸🇦  | | `Hungarian` | 🇭🇺 | 
+| `Bengali` | 🇮🇳 | | `Indonesian` | 🇮🇩 |
+| `Bulgarian` | 🇧🇬 | | `Italian` | 🇮🇹 |
+| `Chinese (Simplified)` | 🇨🇳 | | `Japanese` | 🇯🇵 | 
+| `Chinese (Traditional)` | 🇹🇼 🇭🇰 | | `Korean` | 🇰🇷 | 
+| `Croatian` | 🇭🇷 | | `Latvian` | 🇱🇻 | 
+| `Czech` | 🇨🇿 | | `Lithuanian` | 🇱🇹 | 
 | `Danish` | 🇩🇰 | 
 | `Dutch` | 🇳🇱 | 
 | `English` | 🇬🇧 🇺🇸 | 
@@ -22,8 +22,8 @@ TMajesty support all main languages at worldwide level. Anyway if you need some 
 | `French` | 🇫🇷 | 
 | `German` | 🇩🇪 |
 | `Greek` | 🇬🇷 | 
-| `Hindi` | 🇮🇳 | 
-| `Hungarian` | 🇭🇺 | 
 
-| `Italian` | :it: | 
+
+
+
 
