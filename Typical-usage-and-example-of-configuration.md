@@ -3,7 +3,7 @@
 TMajesty supports a wide type of configuration that it should satisfy every kind of needed. 
 This is the basic mode of translation that you will be able to mix according to your needs:
 
-* [Flag translation](#flag translation)
+* [Flag translation](#flag)
 * Auto-Translation at user level (server wide)
 * Auto-Translation at role level (server wide)
 * Auto-Translation at Channel level
@@ -12,3 +12,5 @@ This is the basic mode of translation that you will be able to mix according to 
 * Natural Language translation
 
 ### Flag Translation
+
+> This is the most common used function in a translation bot. This is based on the reaction by a member to a message. Just to react to a message that we want to translate with Flag Nation and TMajesty interact responding with a new message that contains the translation in the Flag Nation language of the original message. 
