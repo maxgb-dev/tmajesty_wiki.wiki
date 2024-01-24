@@ -44,3 +44,8 @@ This mode activate an auto translation feature for the selected user. So, any ti
 | :---        |    :----:   | :----: | :----: | :----: |
 |```/setup auto-user``` | ```<user>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| ```Yes or No``` |
 
+To deactivate this feature at a user, just to type this command:
+
+| Syntax      | Option User | 
+| :---        |    :----:   | 
+|```/setup auto-off-user``` | ```<user>``` |
