@@ -1,7 +1,8 @@
 # Supported Languages
 
-TMajesty support all main languages at worldwide level. Anyway if you need some special language, please notify us on [#help-channel](https://discord.com/channels/1018241106678390804/1018241107131383898) of our Discord Server and we are glad to analyze your request and evaluate it. Take in mind that some uncommon languages could not be supported by all TMajesty translation engines.   () 
+TMajesty support all main languages at worldwide level. Anyway if you need some special language, please notify us on [#help-channel](https://discord.com/channels/1018241106678390804/1018241107131383898) of our Discord Server and we are glad to analyze your request and evaluate it. Take in mind that some uncommon languages could not be supported by all TMajesty translation engines.
 
+> Below the actual languages supported. You can print this list at BOT level also by `/languages` slash command.
 
 | Language | Flags supported |  | Language | Flags supported |
 | :------- | :---: | - | :------- | :---: |
