@@ -16,9 +16,14 @@ TMajesty support all main languages at worldwide level. Anyway if you need some 
 | `Danish` | 🇩🇰 | 
 | `Dutch` | 🇳🇱 | 
 | `English` | 🇬🇧 🇺🇸 | 
-| `German` | :de: |
+| `Espanol` | 🇪🇸 | 
+| `Estonian` | 🇪🇪 | 
+| `Finnish` | 🇫🇮 | 
+| `French` | 🇫🇷 | 
+| `German` | 🇩🇪 |
+| `Greek` | 🇬🇷 | 
+| `Hindi` | 🇮🇳 | 
+| `Hungarian` | 🇭🇺 | 
 
- 
 | `Italian` | :it: | 
-| `French` | :fr: | 
-| `Espanol` | :es: | 
+
