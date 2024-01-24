@@ -48,7 +48,7 @@ This mode activate an auto translation feature for the selected user. So, any ti
 > ***Forced (optional)*** parameter should be used to tell TMajesty if all messages of the user must always be translated to target language [**Forced = Yes**] or not to translate them if source language is equal to target language [**Forced = No**]. This is very usefull because users often try to write messages also in target language (they want to learn language), so TMajesty avoid to duplicate a message that should be already understood by readers.
 
 > [!NOTE]
-> Take in mind that with **Forced option set to No**, TMajesty need always try to translate the source message to identify the language source. Then chars charging is always done. **On the other side, the channels will be more clean to the readers**.
+> Take in mind that with **Forced option set to No**, TMajesty need always try to translate the source message to identify the language source. Then chars charging is always done. **On the other side, the channels will be more clean to the readers and this could be very useful in high traffic channels**.
 
 To deactivate this feature for a user, just to type this command:
 
