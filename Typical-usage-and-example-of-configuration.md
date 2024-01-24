@@ -21,4 +21,4 @@ This is the basic mode of translation that you will be able to mix according to 
 
 ![Flag_simple](https://tmajesty.xyz/img/flag_standard.png)
 > [!NOTE]
-> This one adopt the default standard style that has more enrichment like link to original message (Jump to message) and other info about wich user have requested the translation
+> This one adopt the default standard style that has more enrichment like link to original message (==Jump to original message!==) and other info about wich user have requested the translation and who is the author of original message.
