@@ -1,4 +1,4 @@
-# Typical usage and example of configuration
+# Translation methods and examples
 
 TMajesty supports a wide type of configuration that it should satisfy every kind of needed. 
 This is the basic mode of translation that you will be able to mix according to your needs:
