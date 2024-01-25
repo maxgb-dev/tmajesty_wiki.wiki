@@ -1,7 +1,7 @@
 # Translation methods and examples
 
 TMajesty supports a wide type of configuration that it should satisfy every kind of needed. 
-This is the basic mode of translation that you will be able to mix according to your needs: [^1]
+This is the basic mode of translation that you will be able to mix according to your needs:
 
 * [Flag translation](#flag-translation)
 * [Auto-Translation at User level (server wide)](#auto-translation-at-user-level-server-wide)
@@ -79,12 +79,10 @@ Well, we can use this mode and then we are going to create a special role like t
 Then just to add all Chinese users to this Role so when TMajesty intercept their messages and verify their Role, it understand that the messages must be translated to english.
 
 > [!NOTE]
-> This translation mode has an implicit option ***Forced = No*** and then with referring to example above, if user write a message in English, TMajesty do not post the translation message. (Please refer to this Note **<sup>[1](#myfootnote1)</sup>**)
+> This translation mode has an implicit option ***Forced = No*** and then with referring to example above, if user write a message in English, TMajesty do not post the translation message. (Please refer to this Note **<sup>[Note 1](#myfootnote1)</sup>**)
 
 
 
 
 
-<a name="myfootnote1">1</a>: ***Forced*** parameter should be used to tell TMajesty if all messages of the user must always be translated to target language [**Forced = Yes**] or not to translate them if source language is equal to target language [**Forced = No**]. This is very usefull because users often try to write messages also in target language (they want to learn language), so TMajesty avoid to duplicate a message that should be already understood by readers.
-
-[^1]: this note is tesing
+<a name="myfootnote1">**Note 1**</a>: ***Forced*** parameter should be used to tell TMajesty if all messages of the user must always be translated to target language [**Forced = Yes**] or not to translate them if source language is equal to target language [**Forced = No**]. This is very usefull because users often try to write messages also in target language (they want to learn language), so TMajesty avoid to duplicate a message that should be already understood by readers.
