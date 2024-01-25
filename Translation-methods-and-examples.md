@@ -79,5 +79,11 @@ Well, we can use this mode and then we are going to create a special role like t
 Then just to add all Chinese users to this Role so when TMajesty intercept their messages and verify their Role, it understand that the messages must be translated to english.
 
 > [!NOTE]
-> This translation mode has an implicit option ***Forced = No*** and then with referring to example above, if user write a message in English, TMajesty do not post the translation message. ([Please refer to this Note](#forced-no))
+> This translation mode has an implicit option ***Forced = No*** and then with referring to example above, if user write a message in English, TMajesty do not post the translation message. (Please refer to this Note) <sup>[1](#myfootnote1)</sup>
+
+
+
+
+
+<a name="myfootnote1">1</a>: Footnote content goes here
 
