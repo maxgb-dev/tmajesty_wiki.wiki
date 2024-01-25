@@ -79,7 +79,7 @@ Well, we can use this mode and then we are going to create a special role like t
 Then just to add all Chinese users to this Role so when TMajesty intercept their messages and verify their Role, it understand that the messages must be translated to english.
 
 <p align="left">
-<img width="35%" height="35%" src="https://tmajesty.xyz/img/role_auto_translation.png">
+<img width="55%" height="55%" src="https://tmajesty.xyz/img/role_auto_translation.png">
 </p>
 
 > [!NOTE]
