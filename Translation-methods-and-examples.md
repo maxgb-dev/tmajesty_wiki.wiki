@@ -68,7 +68,7 @@ This method activates an automatic translation feature for all the user that the
 
 There is no specific command to activate this auto-translation mode, just to create a Role in you server with a special syntax and add the users that we want TMajesty translate, into it. 
 
-Let's explain with an example:
+Let's explain with a typical usage example:
 
 > We have 200 members in our server but 60 of these are of Chinese origin an then we need to translate all of them to English because our server has this language as preferred. We need this kind of translation in all channels.
 
