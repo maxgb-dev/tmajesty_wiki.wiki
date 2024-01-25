@@ -1,6 +1,6 @@
 # Translation methods and examples
 
-TMajesty supports a wide type of configuration that it should satisfy every kind of needed. 
+TMajesty supports a wide type of configuration that it should satisfy every kind of needed.
 This is the basic mode of translation that you will be able to mix according to your needs:
 
 * [Flag translation](#flag-translation)
@@ -80,6 +80,24 @@ Then just to add all Chinese users to this Role so when TMajesty intercept their
 
 > [!NOTE]
 > This translation mode has an implicit option ***Forced = No*** and then with referring to example above, if user write a message in English, TMajesty do not post the translation message. (Please refer to this Note **<sup>[Note 1](#myfootnote1)</sup>**)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
