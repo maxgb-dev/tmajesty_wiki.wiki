@@ -17,7 +17,7 @@ This is the most common used function in a translation bot. This is based on the
 
 Let's see an example:
 <p align="left">
-<img width="35%" height="35%" src="https://tmajesty.xyz/img/flag_simple.png" style="border: 2px">
+<img width="35%" height="35%" src="https://tmajesty.xyz/img/flag_simple.png">
 </p>
 
 > This is a Flag Translation with a simple style template
@@ -77,6 +77,10 @@ Well, we can use this mode and then we are going to create a special role like t
 ```tmajesty-auto-en``` where "en" represent the language target code (English)
 
 Then just to add all Chinese users to this Role so when TMajesty intercept their messages and verify their Role, it understand that the messages must be translated to english.
+
+<p align="left">
+<img width="35%" height="35%" src="https://tmajesty.xyz/img/role_auto_translation.png">
+</p>
 
 > [!NOTE]
 > This translation mode has an implicit option ***Forced = No*** and then with referring to example above, if user write a message in English, TMajesty do not post the translation message. (Please refer to this Note **<sup>[Note 1](#myfootnote1)</sup>**)
