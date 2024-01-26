@@ -93,7 +93,7 @@ This method activates automatic translation into a preferred language for all me
 | :-----        |    :-----:   | :-----: | :----: | :----: |
 |```/setup auto-channel``` | ```<channel>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| ```No, 5min, 10min, 30min``` |
 
-To verify what #channels have this type of configuration, just to type `/stats` command. You will see this info in the bottom og second message.
+To verify what #channels have this type of configuration, just to type `/stats` command. You will see this info in the bottom of second message.
 
 <p align="left">
 <img width="55%" height="55%" src="https://tmajesty.xyz/img/channels_translation.png">
