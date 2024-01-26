@@ -4,7 +4,7 @@
 
 > ***This wiki is currently work in progress. Content may be missing or inaccurate. Thank you for your patient!***
 
-# How TMajesty work
+# Ionstallation and how TMajesty work
 
 If you want to test and use TMajesty, you need to invite it in your Discord server. This is the very first step to do. 
 > [!IMPORTANT]
