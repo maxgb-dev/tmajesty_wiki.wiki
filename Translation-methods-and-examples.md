@@ -85,7 +85,7 @@ Then just to add all Chinese users to this Role so when TMajesty intercept their
 > [!NOTE]
 > This translation mode has an implicit option ***Forced = No*** and then with referring to example above, if user write a message in English, TMajesty do not post the translation message. (Please refer to this Note **<sup>[Note 1](#myfootnote1)</sup>**)
 
-The rule for naming this special role is:
+The rule for creating and naming this special Roles is:
 
 **```tmajesty-auto-xx```**
 
@@ -168,6 +168,8 @@ To verify what #channels have this type of configuration, just to type `/stats` 
 
 
 
+
+***
 
 
 
