@@ -136,7 +136,7 @@ These are all the special codes for all TMajesty supported languages:
 
 This method activates automatic translation into a preferred language for all messages posted by users/members in a specific #Channel. You can enable this method using the command below:
 
-| Syntax      | Option Channel | Option Language List 1 | Option Language List 2 | auto-delete (optional)|
+| Command      | Option Channel | Option Language List 1 | Option Language List 2 | auto-delete (optional)|
 | :-----        |    :-----:   | :-----: | :----: | :----: |
 |```/setup auto-channel``` | ```<channel>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| ```No, 5min, 10min, 30min``` |
 
@@ -158,19 +158,23 @@ This is another most common usage of TMajesty translator. With this feature you 
 
 > Whe have a Discord server with a channel named #chit-chat where all users can send message and communicate toghether. The main language is English. Now we want to open our server to other native language people (French and Spanish) and do not want to use Flag translation or other methos above. 
 
-Well, Synched Channels auto-translation can help us. The first thing to do is to create (duplicate) our #chit-chat channel for the number of additional languages and enrich the channels name with a Flag
+Well, Synched Channels auto-translation can help us. The first thing to do is to create (duplicate) our #chit-chat channel for the number of additional languages and enrich the channels name with a Flag that represent the language used in the channel:
 
-> #chit-chat --> rename in: #chit-chat-en
+> **#chit-chat** --> rename in: **#chit-chat-en**
 
-duplicate it in:
+also duplicate it in:
+
 > #chit-chat-fr
 
 > #chit-chat-es
 
+Now assign all these three channels to a slot by the command `/setup channel`
 
+| Command      | Option channel number | Channel |
+| :-----        |    :-----:   | :-----: |
+|```/setup channel``` | ```<channel number>``` |```<channel>```| 
 
-
-
+repeat this above command for every channel that you want to assign.
 
 
 
