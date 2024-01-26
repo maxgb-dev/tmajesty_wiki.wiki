@@ -214,11 +214,11 @@ Since any cluster must have at least 2 channels, therefore we can have a maximum
 
 | Combination  | Cluster 1 | Cluster 2 | Cluster 3 |
 | :-: | :---: | :---: | :---: |
-| 1 | 9 | - | - |
-| 2 | 7 | 2 | - |
-| 3 | 5 | 2 | 2 |
-| 4 | 4 | 3 | 2 |
-| 5 | 3 | 3 | 3 |
+| 1 | 9 channel | - | - |
+| 2 | 7 channel | 2 channel | - |
+| 3 | 5 channel | 2 channel | 2 channel |
+| 4 | 4 channel | 3 channel | 2 channel |
+| 5 | 3 channel | 3 channel | 3 channel |
 
 
 
