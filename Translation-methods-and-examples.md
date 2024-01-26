@@ -200,7 +200,8 @@ We can see the first 4 channels slot configured with its #channels and related l
 > Take in mind that with this example configuration (four synched channels) Tmajesty will be charge like this: 
 **`source message lenght x 3`**. That's because TMajesty need to make three different languages translation.
 
-
+> [!TIP]
+> TMajesty keeps the status and links between messages and translations for 3 days, so if the author or the admins delete a source message, TMajesty will also delete all related translation messages.
 
 
 
