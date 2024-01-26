@@ -194,8 +194,10 @@ Then type `/stats` command and you will see this new configuration:
 <img width="35%" height="35%" src="https://tmajesty.xyz/img/channels_configured_1.png">
 </p>
 
+We can see the first 4 channels slot configured with its #channels and related language. **From now, if a user write a message in just one of these channels, TMajesty translate it into each other channel using the target language set.
 
-
+> [!NOTE]
+> Take in mind that with this example configuration (four synched channels) Tmajesty charging **`source message lenght x 3`**. This because TMajesty need to make three different languages translation.
 
 
 
