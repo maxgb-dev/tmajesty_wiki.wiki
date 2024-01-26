@@ -205,7 +205,20 @@ We can see the first 4 channels slot configured with its #channels and related l
 
 ## Clusters Channels auto-translation
 
-Related to Synched Channel automatic translation, TMajesty supports the Cluster feature. A cluster is a set of synchronised channels (at least 2) that share the synchronised translation service.
+Related to synched Channel automatic translation mode, TMajesty supports the Cluster feature. A cluster is a set of isolated synchronised channels (at least 2) that use the synchronised translation mode. If we need to create others set of synchronized channels we need to isolate every group by assigning it to a cluster. TMajesty support:
+
+* ```up to 9 channels```
+* ```up to 3 clusters```
+
+Since any cluster must have at least 2 channels, therefore we can have a maximum of 3 clusters of 3 channels each. We can assign all 9 channels to only 1 Cluster also. Below a list of some possible combination using the max number of available channels (you can use less):
+
+| Combination  | Cluster 1 | Cluster 2 | Cluster 3 |
+| :-: | :---: | :---: | :---: |
+| 1 | 9 | - | - |
+| 2 | 7 | 2 | - |
+| 3 | 5 | 2 | 2 |
+| 4 | 4 | 3 | 2 |
+| 5 | 3 | 3 | 3 |
 
 
 
