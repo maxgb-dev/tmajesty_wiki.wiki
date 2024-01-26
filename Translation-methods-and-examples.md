@@ -241,8 +241,8 @@ Now we have this new one configuration, with 2 clusters of 2 channels each one s
 <img width="45%" height="45%" src="https://tmajesty.xyz/img/cluster_moved.png">
 </p>
 
-
-
+> [!CAUTION]
+> Remember the concept of how TMajesty charges chars. Using many synchronised channels can consistently increase the level of character consumption.
 
 
 ***
