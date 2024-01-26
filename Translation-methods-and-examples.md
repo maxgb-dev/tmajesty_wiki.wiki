@@ -210,7 +210,7 @@ Related to synched Channel automatic translation mode, TMajesty supports the Clu
 * ```up to 9 channels```
 * ```up to 3 clusters```
 
-Since any cluster must have at least 2 channels, therefore we can have a maximum of 3 clusters of 3 channels each. We can assign all 9 channels to only 1 Cluster also. Below a list of some possible combination using the max number of available channels (you can use less):
+Since any cluster must have at least 2 channels, therefore we can have a maximum of 3 clusters of 3 channels each. We can assign all 9 channels to only 1 Cluster also. Below a list of possible combinations using the max number of available channels (anyway, you can use less channels...):
 
 | Combination  | Cluster 1 | Cluster 2 | Cluster 3 |
 | :-: | :---: | :---: | :---: |
@@ -220,6 +220,11 @@ Since any cluster must have at least 2 channels, therefore we can have a maximum
 | 4 | 4 channel | 3 channel | 2 channel |
 | 5 | 3 channel | 3 channel | 3 channel |
 
+Any time you assign a channel to a slot channel by `/setup channel` command, it will be **assigned by default to Cluster #1**. Then if you need to move it to other Cluster, just to type this command below, select the cluster and then click the buttons of available blue channels thet we want to move to the new cluster.
+
+| Command      | Option cluster number |
+| :-----        |    :-----:   | :-----: | :-----: |
+|```/setup cluster``` | ```<cluster>``` |
 
 
 
