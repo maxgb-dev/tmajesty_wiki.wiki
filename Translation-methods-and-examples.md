@@ -87,10 +87,12 @@ Then just to add all Chinese users to this Role so when TMajesty intercept their
 
 ## Auto-Translation at Channel level
 
-This method activates an automatic translation for all messages posted by users/members into a specific #Channel. 
+This method activates an automatic translation to a preferred language, for all messages posted by users/members into a specific #Channel.
+
+
 
 > [!NOTE]
-> This kind of feature has more priority than the other methods above (User level and Role level). So, if a user has `Auto-Translation at User level` set or has `Auto-Translation at Role level` set, the target language his message will be always to the target language of `Auto-Translation at Channel level`.
+> This kind of feature has more priority than the others methods above (User level and Role level). So, if a user has `Auto-Translation at User level` set or has `Auto-Translation at Role level` set, the target language of his messages into the specific #Channel will be always set to the target language of `Auto-Translation at Channel level`.
 
 
 
