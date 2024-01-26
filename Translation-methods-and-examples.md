@@ -87,12 +87,17 @@ Then just to add all Chinese users to this Role so when TMajesty intercept their
 
 ## Auto-Translation at Channel level
 
-This method activates an automatic translation to a preferred language, for all messages posted by users/members into a specific #Channel.
-You can activate this method by the command below:
+This method activates automatic translation into a preferred language for all messages posted by users/members in a specific #Channel. You can enable this method using the command below:
 
 | Syntax      | Option Channel | Option Language List 1 | Option Language List 2 | auto-delete (optional)|
 | :-----        |    :-----:   | :-----: | :----: | :----: |
 |```/setup auto-channel``` | ```<channel>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| ```No, 5min, 10min, 30min``` |
+
+To verify what #channels have this type of configuration, just to type `/stats` command. You will see this info in the bottom og second message.
+
+
+
+
 
 > [!TIP]
 > `auto-delete` is an optional parameter (**Default = No**) and could be very useful when your goal is to maintain clean the channel. With this command, you can decide whether to keep the original message or to delete it after xx minutes and to keep only the translated one.
