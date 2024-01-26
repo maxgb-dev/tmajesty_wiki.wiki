@@ -92,13 +92,13 @@ You can activate this method by the command below:
 
 | Syntax      | Option Channel | Option Language List 1 | Option Language List 2 | auto-delete (optional)|
 | :-----        |    :-----:   | :-----: | :----: | :----: |
-|```/setup auto-channel``` | ```<channel>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| ```5min or 10min or 30min``` |
+|```/setup auto-channel``` | ```<channel>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| ```No, 5min, 10min, 30min``` |
 
 > [!TIP]
-> `auto-delete` is an optional parameter but could be very useful to set when our goal is to mantain clean the channel. By this command you may decide to retain original message or delete it after xx mins and mantain only the translation one.
+> `auto-delete` is an optional parameter (**Default = No**) and could be very useful when your goal is to maintain clean the channel. With this command, you can decide whether to keep the original message or to delete it after xx minutes and to keep only the translated one.
 
 > [!NOTE]
-> This kind of feature has more priority than the others methods above (User level and Role level). So, if a user has `Auto-Translation at User level` set or has `Auto-Translation at Role level` set, the target language of his messages into the specific #Channel will be always set to the target language of `Auto-Translation at Channel level`.
+> This type of feature has a higher priority than the other methods above (user level and role level). So, if a user has `Auto translation at user level' or `Auto translation at role level' set, the target language of his messages to the specific #Channel will always be set to the target language of `Auto translation at channel level'.
 
 
 
