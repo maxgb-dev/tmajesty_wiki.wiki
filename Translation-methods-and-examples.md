@@ -232,9 +232,18 @@ Any time you assign a channel to a slot channel by `/setup channel` command, it 
 <img width="45%" height="45%" src="https://tmajesty.xyz/img/cluster_set_up.png">
 </p>
 
+> [!NOTE]
+> We can move ONLY channels BLUE because this color identify channels correctly configured to other cluster (GREEN). However, we are going to click #chit-chat-es and #chit-chat-fr and then move it to Cluster 2.
+
+Now we have this new one configuration, with 2 clusters of 2 channels synched but isolated from other cluster.
+
+<p align="left">
+<img width="45%" height="45%" src="https://tmajesty.xyz/img/cluster_moved.png">
+</p>
+
+
+
+
+
 ***
-
-
-
-
 <a name="myfootnote1">**Note 1**</a>: ***Forced*** parameter should be used to tell TMajesty if all messages of the user must always be translated to target language [**Forced = Yes**] or not to translate them if source language is equal to target language [**Forced = No**]. This is very usefull because users often try to write messages also in target language (they want to learn language), so TMajesty avoid to duplicate a message that should be already understood by readers.
