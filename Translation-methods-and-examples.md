@@ -91,7 +91,7 @@ This method activates an automatic translation to a preferred language, for all 
 You can activate this method by the command below:
 
 | Syntax      | Option Channel | Option Language List 1 | Option Language List 2 | auto-delete (optional)|
-| :---        |    :----:   | :----: | :----: | :----: |
+| :-----        |    :-----:   | :-----: | :----: | :----: |
 |```/setup auto-channel``` | ```<channel>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| ```5min or 10min or 30min``` |
 
 > [!TIP]
