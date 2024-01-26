@@ -170,19 +170,31 @@ also duplicate it in:
 
 > #chit-chat-🇪🇸
 
-Now assign all these four channels to a slot by the command `/setup channel`
-
-| Command      | Option channel number | Channel |
-| :-----        |    :-----:   | :-----: |
-|```/setup channel``` | ```<channel number>``` |```<channel>```| 
-
-repeat this above command for every channel that you want to assign.
-
 Now we have this new #channels tree:
 
 <p align="left">
 <img width="35%" height="35%" src="https://tmajesty.xyz/img/channels_synched_example.jpg">
 </p>
+
+Now assign all these four channels to a slot by `/setup channel` command:
+
+| Command      | Option channel number | Channel |
+| :-----        |    :-----:   | :-----: |
+|```/setup channel``` | ```<channel number>``` |```<channel>```| 
+
+repeat this above command for every channel that you want to assign. Now you need to assign the target language at every single channel by `/setup language` command:
+
+| Command      | Option channel number | Language List 1 | Language List 2 |
+| :-----        |    :-----:   | :-----: | :-----: |
+|```/setup language``` | ```<channel>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| 
+
+Then type `/stats` command and you will see this new configuration:
+
+<p align="left">
+<img width="35%" height="35%" src="https://tmajesty.xyz/img/channels_configured_1.png">
+</p>
+
+
 
 
 
