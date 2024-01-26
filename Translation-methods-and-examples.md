@@ -85,6 +85,55 @@ Then just to add all Chinese users to this Role so when TMajesty intercept their
 > [!NOTE]
 > This translation mode has an implicit option ***Forced = No*** and then with referring to example above, if user write a message in English, TMajesty do not post the translation message. (Please refer to this Note **<sup>[Note 1](#myfootnote1)</sup>**)
 
+The rule for naming this special role is:
+
+tmajesty-auto-xx
+
+> xx must be a special code that represent the target language
+
+These are all the codes for all TMajesty supported languages:
+
+| Flag      | Language | special code |
+| :--- | :----: | :---: | 
+|🇦🇱| Albanian | sq |
+|🇸🇦| Arabic | ar |
+🇧🇩 - Bengali - [bn]
+🇧🇬 - Bulgarian - [bg]
+🇨🇳 - Chinese(Simpl.) - [zh]
+🇹🇼🇭🇰 - Chinese(Tradit.) - [tw]
+🇭🇷 - Croatian - [hr]
+🇨🇿 - Czech - [cs]
+🇩🇰 - Danish - [da]
+🇳🇱 - Dutch - [nl]
+🇬🇧🇺🇸🇺🇲 - English - [en]
+🇪🇸🇪🇦 - Español - [es]
+🇪🇪 - Estonian - [et]
+🇫🇮 - Finnish - [fi]
+🇫🇷 - French - [fr]
+🇩🇪 - German - [de]
+🇬🇷 - Greek - [el]
+🇮🇳 - Hindi - [hi]
+🇭🇺 - Hungarian - [hu]
+🇮🇩 - Indonesian - [id]
+🇮🇹 - Italian - [it]
+🇯🇵 - Japanese - [ja]
+🇰🇷 - Korean - [ko]
+🇱🇻 - Latvian - [lv]
+🇱🇹 - Lithuanian - [lt]
+🇮🇷🇹🇯🇦🇫 - Persian - [fa]
+🇵🇱 - Polish - [pl]
+🇵🇹 - Portuguese - [pt]
+🇷🇴 - Romanian - [ro]
+🇷🇺 - Russian - [ru]
+🇸🇰 - Slovak - [sk]
+🇸🇮 - Slovenian - [sl]
+🇸🇪 - Swedish - [sv]
+🇹🇷 - Turkish - [tr]
+🇺🇦 - Ukrainian - [uk]
+🇻🇳 - Vietnamese - [vi]
+
+
+
 ## Auto-Translation at Channel level
 
 This method activates automatic translation into a preferred language for all messages posted by users/members in a specific #Channel. You can enable this method using the command below:
