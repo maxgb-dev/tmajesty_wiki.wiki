@@ -8,7 +8,7 @@ This is the basic mode of translation that you will be able to mix according to 
 * [Auto-Translation at Role level (server wide)](#auto-translation-at-role-level-server-wide)
 * [Auto-Translation at Channel level](#auto-translation-at-channel-level)
 * [Synched Channels auto-translation](#synched-channels-auto-translation)
-* Clusters Channels auto-translation
+* [Clusters Channels auto-translation](#clusters-channels-auto-translation)
 * Natural Language translation
 
 ## Flag translation
