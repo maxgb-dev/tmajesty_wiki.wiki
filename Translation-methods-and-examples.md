@@ -97,42 +97,40 @@ These are all the codes for all TMajesty supported languages:
 | :--- | :----: | :---: | 
 |🇦🇱| Albanian | sq |
 |🇸🇦| Arabic | ar |
-🇧🇩 - Bengali - [bn]
-🇧🇬 - Bulgarian - [bg]
-🇨🇳 - Chinese(Simpl.) - [zh]
-🇹🇼🇭🇰 - Chinese(Tradit.) - [tw]
-🇭🇷 - Croatian - [hr]
-🇨🇿 - Czech - [cs]
-🇩🇰 - Danish - [da]
-🇳🇱 - Dutch - [nl]
-🇬🇧🇺🇸🇺🇲 - English - [en]
-🇪🇸🇪🇦 - Español - [es]
-🇪🇪 - Estonian - [et]
-🇫🇮 - Finnish - [fi]
-🇫🇷 - French - [fr]
-🇩🇪 - German - [de]
-🇬🇷 - Greek - [el]
-🇮🇳 - Hindi - [hi]
-🇭🇺 - Hungarian - [hu]
-🇮🇩 - Indonesian - [id]
-🇮🇹 - Italian - [it]
-🇯🇵 - Japanese - [ja]
-🇰🇷 - Korean - [ko]
-🇱🇻 - Latvian - [lv]
-🇱🇹 - Lithuanian - [lt]
-🇮🇷🇹🇯🇦🇫 - Persian - [fa]
-🇵🇱 - Polish - [pl]
-🇵🇹 - Portuguese - [pt]
-🇷🇴 - Romanian - [ro]
-🇷🇺 - Russian - [ru]
-🇸🇰 - Slovak - [sk]
-🇸🇮 - Slovenian - [sl]
-🇸🇪 - Swedish - [sv]
-🇹🇷 - Turkish - [tr]
-🇺🇦 - Ukrainian - [uk]
-🇻🇳 - Vietnamese - [vi]
-
-
+|🇧🇩| Bengali| bn |
+|🇧🇬| Bulgarian | bg |
+|🇨🇳| Chinese(Simpl.) | zh |
+|🇹🇼🇭🇰| Chinese(Tradit.) | tw |
+|🇭🇷| Croatian | hr |
+|🇨🇿| Czech | cs |
+|🇩🇰| Danish | da |
+|🇳🇱| Dutch | nl |
+|🇬🇧🇺🇸🇺🇲| English | en |
+|🇪🇸🇪🇦| Español | es |
+|🇪🇪| Estonian | et |
+|🇫🇮| Finnish | fi |
+|🇫🇷| French | fr |
+|🇩🇪| German | de |
+|🇬🇷| Greek | el |
+|🇮🇳| Hindi | hi |
+|🇭🇺| Hungarian | hu |
+|🇮🇩| Indonesian | id |
+|🇮🇹| Italian | it |
+|🇯🇵| Japanese | ja |
+|🇰🇷| Korean | ko |
+|🇱🇻| Latvian | lv |
+|🇱🇹| Lithuanian | lt |
+|🇮🇷🇹🇯🇦🇫| Persian | fa |
+|🇵🇱| Polish | pl |
+|🇵🇹| Portuguese | pt |
+|🇷🇴| Romanian | ro |
+|🇷🇺| Russian | ru |
+|🇸🇰| Slovak | sk |
+|🇸🇮| Slovenian | sl |
+|🇸🇪| Swedish | sv |
+|🇹🇷| Turkish | tr |
+|🇺🇦| Ukrainian | uk |
+|🇻🇳| Vietnamese | vi |
 
 ## Auto-Translation at Channel level
 
