@@ -229,7 +229,7 @@ Any time you assign a channel to a slot channel by `/setup channel` command, it 
 > We will go to use our example above of four #chit-chat channels to move 2 of these channels to Cluster 2. Then after type the cluster command selecting Cluster 2, TMajesty respond with this message and configuration schema:
 
 <p align="left">
-<img width="35%" height="35%" src="https://tmajesty.xyz/img/cluster_setup.png">
+<img width="35%" height="35%" src="https://tmajesty.xyz/img/cluster_set_up.png">
 </p>
 
 ***
