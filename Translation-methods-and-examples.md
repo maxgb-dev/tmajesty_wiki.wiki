@@ -156,19 +156,21 @@ To verify what #channels have this type of configuration, just to type `/stats` 
 
 This is another most common usage of TMajesty translator. With this feature you can configure up to 9 #channels all with their specific target language and synchronize them with each other. Let's try to show you a simple use case.
 
-> Whe have a Discord server with a channel named #chit-chat where all users can send message and communicate toghether. The main language is English. Now we want to open our server to other native language people (French and Spanish) and do not want to use Flag translation or other methos above. 
+> Whe have a Discord server with a channel named #chit-chat where all users can send message and communicate toghether. The main language is English. Now we want to open our server to other native language people (French, German and Spanish) and do not want to use Flag translation or other methos above. 
 
-Well, Synched Channels auto-translation can help us. The first thing to do is to create (duplicate) our #chit-chat channel for the number of additional languages and enrich the channels name with a Flag that represent the language used in the channel:
+Well, Synched Channels auto-translation can help us. The first thing to do is to create (duplicate) our #chit-chat channel for the number of additional languages and enrich the channels name with something that represent the language used inside (i.e.: Flag):
 
-> **#chit-chat** --> rename in: **#chit-chat-en**
+> **#chit-chat** --> rename in: **#chit-chat-🇬🇧**
 
 also duplicate it in:
 
-> #chit-chat-fr
+> #chit-chat-🇫🇷
 
-> #chit-chat-es
+> #chit-chat-🇩🇪
 
-Now assign all these three channels to a slot by the command `/setup channel`
+> #chit-chat-🇪🇸
+
+Now assign all these four channels to a slot by the command `/setup channel`
 
 | Command      | Option channel number | Channel |
 | :-----        |    :-----:   | :-----: |
@@ -176,6 +178,11 @@ Now assign all these three channels to a slot by the command `/setup channel`
 
 repeat this above command for every channel that you want to assign.
 
+Now we have this new #channels tree:
+
+<p align="left">
+<img width="55%" height="55%" src="https://tmajesty.xyz/img/channels_synched_example.jpg">
+</p>
 
 
 
