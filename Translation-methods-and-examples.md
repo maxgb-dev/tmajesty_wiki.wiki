@@ -85,14 +85,12 @@ Then just to add all Chinese users to this Role so when TMajesty intercept their
 > [!NOTE]
 > This translation mode has an implicit option ***Forced = No*** and then with referring to example above, if user write a message in English, TMajesty do not post the translation message. (Please refer to this Note **<sup>[Note 1](#myfootnote1)</sup>**)
 
-## Auto-Translation at Channel
+## Auto-Translation at Channel level
 
 This method activates an automatic translation for all messages posted by users/members into a specific #Channel. 
 
-When it is activated to a ch
-
 > [!NOTE]
-> Everytime that you read here ***"..at serverwide level.."***, it means that action/translation will be done in all channels where TMajesty has the right permissions to do it (i.e.: View channel, Send message ...)
+> This kind of feature has more priority than the other methods above (User level and Role level). So, if a user has `Auto-Translation at User level` set or has `Auto-Translation at Role level` set, the target language his message will be always to the target language of `Auto-Translation at Channel level`.
 
 
 
