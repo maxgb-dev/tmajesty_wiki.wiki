@@ -203,7 +203,9 @@ We can see the first 4 channels slot configured with its #channels and related l
 > [!TIP]
 > TMajesty keeps the status and links between messages and translations for 3 days, so if the author or the admins delete a source message, TMajesty will also delete all related translation messages.
 
+## Clusters Channels auto-translation
 
+Related to Synched Channel automatic translation, TMajesty supports the Cluster feature. A cluster is a set of synchronised channels (at least 2) that share the synchronised translation service.
 
 
 
