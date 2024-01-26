@@ -95,7 +95,9 @@ This method activates automatic translation into a preferred language for all me
 
 To verify what #channels have this type of configuration, just to type `/stats` command. You will see this info in the bottom og second message.
 
-
+<p align="left">
+<img width="55%" height="55%" src="https://tmajesty.xyz/img/channels_translation.png">
+</p>
 
 
 
