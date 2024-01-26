@@ -146,14 +146,15 @@ To verify what #channels have this type of configuration, just to type `/stats` 
 <img width="55%" height="55%" src="https://tmajesty.xyz/img/channels_translation.png">
 </p>
 
-
-
 > [!TIP]
-> `auto-delete` is an optional parameter (**Default = No**) and could be very useful when your goal is to maintain clean the channel. With this command, you can decide whether to keep the original message or to delete it after xx minutes and to keep only the translated one.
+> `auto-delete` is an optional parameter (**Default = No**) and could be very useful when your goal is to maintain clean the channel. With this command, you can decide whether to keep the original message or to delete it after **xx** minutes and to keep only the translated one.
 
 > [!NOTE]
 > This type of feature has a higher priority than the other methods above (user level and role level). So, if a user has `Auto translation at user level' or `Auto translation at role level' set, the target language of his messages to the specific #Channel will always be set to the target language of `Auto translation at channel level'.
 
+## Synched Channels auto-translation
+
+This method activates automatic translation into a preferred language for all messages posted by users/members in a specific #Channel. You can enable this method using the command below:
 
 
 
