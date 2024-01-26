@@ -87,13 +87,13 @@ Then just to add all Chinese users to this Role so when TMajesty intercept their
 
 The rule for naming this special role is:
 
-tmajesty-auto-xx
+**```tmajesty-auto-xx```**
 
 > xx must be a special code that represent the target language
 
-These are all the codes for all TMajesty supported languages:
+These are all the special codes for all TMajesty supported languages:
 
-| Flag      | Language | special code |
+| Flag  | Language | special code |
 | :--- | :----: | :---: | 
 |🇦🇱| Albanian | sq |
 |🇸🇦| Arabic | ar |
