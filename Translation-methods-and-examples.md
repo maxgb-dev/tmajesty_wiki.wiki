@@ -233,9 +233,9 @@ Any time you assign a channel to a slot channel by `/setup channel` command, it 
 </p>
 
 > [!NOTE]
-> We can move ONLY channels BLUE because this color identify channels correctly configured to other cluster (GREEN). However, we are going to click #chit-chat-es and #chit-chat-fr and then move it to Cluster 2.
+> We can move **ONLY BLUE channels** because this color identify channels correctly configured and obviously assigned to other cluster. However, we are going to click **#chit-chat-🇪🇸 and #chit-chat-🇫🇷** and then move it to **Cluster 2**.
 
-Now we have this new one configuration, with 2 clusters of 2 channels synched but isolated from other cluster.
+Now we have this new one configuration, with 2 clusters of 2 channels each one synched toghether, but isolated from other cluster.
 
 <p align="left">
 <img width="45%" height="45%" src="https://tmajesty.xyz/img/cluster_moved.png">
