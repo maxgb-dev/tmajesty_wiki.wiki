@@ -181,7 +181,7 @@ repeat this above command for every channel that you want to assign.
 Now we have this new #channels tree:
 
 <p align="left">
-<img width="55%" height="55%" src="https://tmajesty.xyz/img/channels_synched_example.jpg">
+<img width="35%" height="35%" src="https://tmajesty.xyz/img/channels_synched_example.jpg">
 </p>
 
 
