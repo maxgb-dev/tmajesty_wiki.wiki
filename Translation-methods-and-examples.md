@@ -222,8 +222,8 @@ Since any cluster must have at least 2 channels, therefore we can have a maximum
 
 Any time you assign a channel to a slot channel by `/setup channel` command, it will be **assigned by default to Cluster #1**. Then if you need to move it to other Cluster, just to type this command below, select the cluster and then click the buttons of available blue channels thet we want to move to the new cluster.
 
-| Command      | Option cluster number |
-| :-----        |    :-----:   | :-----: | :-----: |
+| Command | Option cluster number |
+| :-----  | :-----: | 
 |```/setup cluster``` | ```<cluster>``` |
 
 
