@@ -245,5 +245,18 @@ Now we have this new one configuration, with 2 clusters of 2 channels each one s
 > Remember the concept of how TMajesty charges chars. Using many synchronised channels can consistently increase the level of character consumption.
 
 
+## Natural Language translation
+
+This function could be used by users and also the admins. It set the Natural Language of a user. This means that the users, by using an APP Command, mey be able to translate every message in their natural language. Client Discord has special command it can be customized and used in an interaction with a message. Below a screenshot from PC Discord Client (APP commands are available on Mobile Client too):
+
+<p align="left">
+<img width="45%" height="45%" src="https://tmajesty.xyz/img/app_commands.png">
+</p>
+
+
+
+
+
+
 ***
 <a name="myfootnote1">**Note 1**</a>: ***Forced*** parameter should be used to tell TMajesty if all messages of the user must always be translated to target language [**Forced = Yes**] or not to translate them if source language is equal to target language [**Forced = No**]. This is very usefull because users often try to write messages also in target language (they want to learn language), so TMajesty avoid to duplicate a message that should be already understood by readers.
