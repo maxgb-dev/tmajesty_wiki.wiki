@@ -255,12 +255,12 @@ This function could be used by users and also the admins. It set the Natural Lan
 
 > **Translate to Natural** is the APP command that we are talking about.
 
-There are 2 independent command to setup Natural Language. One for the Users and one for the Admins (often users are not able to setup theirself and then with Admin command you can do it on behalf of them.
+There are 2 independent command to setup Natural Language. One for the Users and one for the Admins (**often users are not able to setup theirself and then with Admin command you can do it on behalf of them**).
 
-|Type of command | Command      | Option User | Language List 1 | Language List 2 |
+|Type of command | Command      | Option Member | Language List 1 | Language List 2 |
 | :-----        |    :-----:   | :-----: | :-----: | :-----: |
 | **Users commmand** |```/set-natural``` | ```--``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| 
-| **Admins commmand** |```/set-members-natural``` | ```<user>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| 
+| **Admins commmand** |```/set-members-natural``` | ```<member>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| 
 
 
 
