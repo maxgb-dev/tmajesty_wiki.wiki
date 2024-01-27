@@ -9,7 +9,7 @@ This is the basic mode of translation that you will be able to mix according to 
 * [Auto-Translation at Channel level](#auto-translation-at-channel-level)
 * [Synched Channels auto-translation](#synched-channels-auto-translation)
 * [Clusters Channels auto-translation](#clusters-channels-auto-translation)
-* Natural Language translation
+* [Natural Language translation](#natural-language-translation)
 
 ## Flag translation
 
@@ -253,7 +253,13 @@ This function could be used by users and also the admins. It set the Natural Lan
 <img width="45%" height="45%" src="https://tmajesty.xyz/img/app_commands.png">
 </p>
 
+> **Translate to Natural** is the APP command that we are talking about.
 
+There are 2 independent command to setup Natural Language. One for the Users and one for the Admins (often users are not able to setup theirself and then with Admin command you can do it on behalf of them.
+
+|Type of command | Command      | Option User | Language List 1 | Language List 2 |
+| :-----        |    :-----:   | :-----: | :-----: | :-----: |
+| **User commmand** |```/set-natural``` | ```<channel>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| 
 
 
 
