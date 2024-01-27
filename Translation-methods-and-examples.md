@@ -259,8 +259,8 @@ There are 2 independent command to setup Natural Language. One for the Users and
 
 |Type of command | Command      | Option User | Language List 1 | Language List 2 |
 | :-----        |    :-----:   | :-----: | :-----: | :-----: |
-| **User commmand** |```/set-natural``` | ```<channel>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| 
-
+| **Users commmand** |```/set-natural``` | ```--``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| 
+| **Admins commmand** |```/set-members-natural``` | ```<user>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| 
 
 
 
