@@ -1,4 +1,4 @@
-# Translation methods and examples
+# Translation methods and use cases
 
 TMajesty supports a wide type of configuration that it should satisfy every kind of needed.
 This is the basic mode of translation that you will be able to mix according to your needs:
@@ -131,6 +131,11 @@ These are all the special codes for all TMajesty supported languages:
 |🇹🇷| Turkish | tr |
 |🇺🇦| Ukrainian | uk |
 |🇻🇳| Vietnamese | vi |
+
+
+> [!TIP]
+> And how we can manage all the Chinese members that they need to understand who writes in English ? Well, they can use the [Natural Translation](#natural-language-translation) function wich we will talk about later in this Wiki
+
 
 ## Auto-Translation at Channel level
 
