@@ -268,7 +268,7 @@ There are 2 independent commands to set up Natural Language. One for the members
 | **Users commmand** |```/set-natural``` | ```--``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| 
 | **Admins commmand** |```/set-members-natural``` | ```<member>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| 
 
-The very good thing about this feature is the use of **Ephemeral Message**, so all the natural translation is only visible to the user who has requested it. With Ephemeral Message you improve the channel cleanliness and readability.Below and example of Natural Translation. As you can see from the cyan arrow, the message is of type Ephemeral.
+The very good thing about this feature is the use of **Ephemeral Message** (this is possible because we are interacting with an APP command), so all the natural translations are only visible to the user who has requested it. With Ephemeral Message you improve the channel cleanliness and readability.Below and example of Natural Translation. As you can see from the cyan arrow, the message is of type Ephemeral.
 
 <p align="left">
 <img width="45%" height="45%" src="https://tmajesty.xyz/img/example_natural_translation.png">
