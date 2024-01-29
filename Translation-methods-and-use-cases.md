@@ -33,7 +33,7 @@ Let's see an example:
 
 | Syntax      | Option |
 | :---        |    :----:   |
-|```/setup flag-style``` | Simple or Default |```
+|```/setup flag-style``` | ```Simple``` or ```Default``` |```
 
 ## Auto-Translation at User level (server wide)
 
