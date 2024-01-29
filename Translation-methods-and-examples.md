@@ -268,11 +268,13 @@ There are 2 independent commands to set up Natural Language. One for the members
 | **Users commmand** |```/set-natural``` | ```--``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| 
 | **Admins commmand** |```/set-members-natural``` | ```<member>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| 
 
-The very good thing about this feature is the use of **Ephemeral Message** (this is possible because we are interacting with an APP command), so all the natural translations are only visible to the user who has requested it. With Ephemeral Message you improve the channel cleanliness and readability.Below and example of Natural Translation. As you can see from the cyan arrow, the message is of type Ephemeral.
+The very good thing about this feature is the use of **Ephemeral Message** (this is possible because we are interacting with an APP command), so all the natural translations are only visible to the user who has requested it. With Ephemeral Message you improve the channel cleanliness and readability. Here an example of Natural Translation. 
 
 <p align="left">
 <img width="45%" height="45%" src="https://tmajesty.xyz/img/example_natural_translation.png">
 </p>
+
+> **As you can see from the cyan arrow, the message is of type Ephemeral.**
 
 ***
 <a name="myfootnote1">**Note 1**</a>: ***Forced*** parameter should be used to tell TMajesty if all messages of the user must always be translated to target language [**Forced = Yes**] or not to translate them if source language is equal to target language [**Forced = No**]. This is very usefull because users often try to write messages also in target language (they want to learn language), so TMajesty avoid to duplicate a message that should be already understood by readers.
