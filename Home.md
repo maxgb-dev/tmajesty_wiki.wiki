@@ -1,4 +1,8 @@
 # Welcome to the TMajesty wiki!
+![Badge_1](https://img.shields.io/badge/Translation%20BOT-TMajesty-brightgreen?style=plastic&logo=discord&logoColor=white)
+![Badge_1](https://img.shields.io/badge/TMajesty-Wiki-blue?style=plastic&logo=github&logoColor=white)
+![Badge_1](https://img.shields.io/badge/Majesty-Translator-orange?style=plastic&logo=python&logoColor=white)
+
 ![TMajesty](https://tmajesty.xyz/img/tmajesty_ico.png)
 
 
