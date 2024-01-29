@@ -44,7 +44,7 @@ This method activates an automatic translation feature for the selected user. So
 
 | Syntax      | Option User | Option Language List 1 | Option Language List 2 | Forced (optional)|
 | :---        |    :----:   | :----: | :----: | :----: |
-|```/setup auto-user``` | ```<user>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| ```Yes or No``` |
+|```/setup auto-user``` | ```<user>``` |```<language>``` or ```<NEXT>```| ```<language>``` or ```<SKIP>```| ```Yes``` or ```No``` |
 
 > [!TIP]
 > ***Forced (optional)*** parameter should be used to tell TMajesty if all messages of the user must always be translated to target language [**Forced = Yes**] or not to translate them if source language is equal to target language [**Forced = No**]. This is very usefull because users often try to write messages also in target language (they want to learn language), so TMajesty avoid to duplicate a message that should be already understood by readers.
@@ -142,7 +142,7 @@ This method activates automatic translation into a preferred language for all me
 
 | Command      | Option Channel | Option Language List 1 | Option Language List 2 | auto-delete (optional)|
 | :-----        |    :-----:   | :-----: | :----: | :----: |
-|```/setup auto-channel``` | ```<channel>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| ```No, 5min, 10min, 30min``` |
+|```/setup auto-channel``` | ```<channel>``` |```<language>``` or ```<NEXT>```| ```<language>``` or ```<SKIP>```| ```No```, ```5min```, ```10min```, ```30min``` |
 
 To verify what #channels have this type of configuration, just to type `/stats` command. You will see this info in the bottom of second message.
 
@@ -190,7 +190,7 @@ repeat this above command for every channel that you want to assign. Now you nee
 
 | Command      | Option channel number | Language List 1 | Language List 2 |
 | :-----        |    :-----:   | :-----: | :-----: |
-|```/setup language``` | ```<channel>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| 
+|```/setup language``` | ```<channel>``` |```<language>``` or ```<NEXT>```| ```<language>``` or ```<SKIP>```| 
 
 Then type `/stats` command and you will see this new configuration:
 
@@ -264,8 +264,8 @@ There are 2 independent commands to set up Natural Language. One for the members
 
 |Type of command | Command      | Option Member | Language List 1 | Language List 2 |
 | :-----        |    :-----:   | :-----: | :-----: | :-----: |
-| **Users commmand** |```/set-natural``` | ```--``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| 
-| **Admins commmand** |```/set-members-natural``` | ```<member>``` |```<language> or <NEXT>```| ```<language> or <SKIP>```| 
+| **Users commmand** |```/set-natural``` | ```--``` |```<language>``` or ```<NEXT>```| ```<language>``` or ```<SKIP>```| 
+| **Admins commmand** |```/set-members-natural``` | ```<member>``` |```<language>``` or ```<NEXT>```| ```<language>``` or ```<SKIP>```| 
 
 The very good thing about this feature is the use of **Ephemeral Message** (this is possible because we are interacting with an APP command), so all the natural translations are only visible to the user who has requested it. With Ephemeral Message you improve the channel cleanliness and readability. Here an example of Natural Translation. 
 
