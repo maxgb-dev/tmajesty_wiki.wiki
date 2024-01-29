@@ -8,7 +8,7 @@ TMajesty support all main languages at worldwide level. Anyway if you need some 
 | :------- | :---: | - | :------- | :---: |
 | `Albanian` | 🇦🇱 | | `Persian` | 🇮🇷 🇹🇯 🇦🇫 🇺🇿 | 
 | `Arabic` | 🇸🇦  | | `Polish` | 🇵🇱 | 
-| `Bengali` | 🇮🇳 | | `Portuguese` | 🇵🇹 | 
+| `Bengali` | 🇮🇳 | | `Portuguese` | 🇵🇹 🇧🇷 | 
 | `Bulgarian` | 🇧🇬 | | `Romanian` | 🇷🇴 | 
 | `Chinese (Simplified)` | 🇨🇳 | | `Russian` | 🇷🇺 | 
 | `Chinese (Traditional)` | 🇹🇼 🇭🇰 | | `Slovak` | 🇸🇰 | 
