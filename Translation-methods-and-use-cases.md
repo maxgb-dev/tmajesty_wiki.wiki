@@ -13,7 +13,7 @@ This is the basic mode of translation that you will be able to mix according to 
 
 ## Flag translation
 
-This is the most common used function in a translation bot. This is based on the reaction by a member to a message. Just to react to a message that we want to translate with Flag Nation and TMajesty interact responding with a new message that contains the translation of original message content in the Flag Nation language. 
+This is the most commonly used function in a translation bot. It is based on a member's reaction to a message. Simply by react to a message that we want to translate with a flag nation and TMajesty interact by responding with a new message that contains the translation of the original message content into the flag nation language.
 
 Let's see an example:
 <p align="left">
