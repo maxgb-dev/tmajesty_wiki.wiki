@@ -138,11 +138,18 @@ These are all the special codes for all TMajesty supported languages:
 
 ## Auto-Translation at Channel level
 
-This method activates automatic translation into a preferred language for all messages posted by users/members in a specific #Channel. You can enable this method using the command below:
+This method adds automatic translation into preferred languages for all messages posted by users/members in a specific #Channel. You can enable this method using the command below:
 
 | Command      | Option Channel | Option Language List 1 | Option Language List 2 | auto-delete (optional)|
 | :-----        |    :-----:   | :-----: | :-----: | :----: |
 |```/setup auto-channel``` | ```<channel>``` |```<language>``` or ```"NEXT"```| ```<language>``` or ```"SKIP"```| ```No```, ```5min```, ```10min```, ```30min``` |
+
+> *When you run the command above, you add a language to the channel. You can add up to 7 different languages.* Take in mind that more are the language more will be the characters charged for every message posted by a user.
+
+<p align="left">
+<img width="55%" height="55%" src="https://tmajesty.xyz/img/auto_channel_multi_lang.png">
+</p>
+
 
 To verify what #channels have this type of configuration, just to type `/stats` command. You will see this info in the bottom of second message.
 
