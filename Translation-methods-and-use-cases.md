@@ -154,7 +154,7 @@ This method adds automatic translation into preferred languages for all messages
 To verify what #channels have this type of configuration, just to type `/stats` command. You will see this info in the bottom of second message.
 
 <p align="left">
-<img width="55%" height="55%" src="https://tmajesty.xyz/img/channels_translation.png">
+<img width="55%" height="55%" src="https://tmajesty.xyz/img/channels_translation_2.png">
 </p>
 
 > [!TIP]
