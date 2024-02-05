@@ -146,6 +146,9 @@ This method adds automatic translation into preferred languages for all messages
 
 Running the above command adds a language to the channel. You can add **up to 7 different languages**. Note that the more languages you add, the more characters will be charged for each message posted by a user.
 
+> [!TIP]
+> If you need to delete a language, please disable automatic channel translation with the command `/setup auto-off-channel`. Then re-configure it with the languages you need.
+
 <p align="left">
 <img width="55%" height="55%" src="https://tmajesty.xyz/img/auto_channel_multi_lang.png">
 </p>
@@ -158,10 +161,6 @@ To verify what #channels have this type of configuration, just to type `/stats` 
 
 > [!TIP]
 > `auto-delete` is an optional parameter (**Default = No**) and could be very useful when your goal is to maintain clean the channel. With this command, you can decide whether to keep the original message or to delete it after **xx** minutes and to keep only the translated one.
-
-> [!TIP]
-> If you need to delete a language, please disable automatic channel translation with the command `/setup auto-off-channel`. Then re-configure it with the languages you need.
-
 
 > [!NOTE]
 > This type of feature has a higher priority than the other methods above (user level and role level). So, if a user has `Auto translation at user level' or `Auto translation at role level' set, the target language of his messages to the specific #Channel will always be set to the target language of `Auto translation at channel level'.
