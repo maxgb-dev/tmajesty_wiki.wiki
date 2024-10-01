@@ -214,7 +214,7 @@ We can see the first 4 channels slot configured with its #channels and related l
 **`source message lenght x 3`**. That's because TMajesty need to make three different languages translation.
 
 > [!TIP]
-> TMajesty keeps the status and links between messages and translations for 3 days, so if the author or the admins delete a source message, TMajesty will also delete all related translation messages.
+> TMajesty keeps the status and links between messages and translations for 3 days, so if the author or the admins edit or delete a source message, TMajesty will also edit (so new trasnlations will be done and charged) or delete all related translation messages.
 
 ## Clusters Channels auto-translation
 
