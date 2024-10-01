@@ -116,6 +116,7 @@ These are all the special codes for all TMajesty supported languages:
 |🇮🇩| Indonesian | id |
 |🇮🇹| Italian | it |
 |🇯🇵| Japanese | ja |
+|🇰🇿| Kazakh | kk |
 |🇰🇷| Korean | ko |
 |🇱🇻| Latvian | lv |
 |🇱🇹| Lithuanian | lt |
