@@ -163,7 +163,7 @@ To verify what #channels have this type of configuration, just to type `/stats` 
 </p>
 
 > [!TIP]
-> `auto-delete` is an optional parameter (**Default = No**) and could be very useful when your goal is to maintain clean the channel. With this command, you can decide whether to keep the original message or to delete it after **xx** minutes and to keep only the translated one.
+> `auto-delete` is an optional parameter (**Default = No**) and could be very useful when your goal is to maintain clean the channel. With this command, you can decide whether to keep the original message or to delete it after **xx** minutes and to keep only the translated one. If source message is writed in one of the target languages, TMajesty do not print this language tranlsation.
 
 > [!NOTE]
 > This type of feature has a higher priority than the other methods above (user level and role level). So, if a user has `Auto translation at user level` or `Auto translation at role level` set, the target languages of his messages to the specific #Channel will always be set to the target languages of `Auto translation at channel level`.
