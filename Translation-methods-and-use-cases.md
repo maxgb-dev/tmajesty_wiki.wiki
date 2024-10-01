@@ -119,6 +119,7 @@ These are all the special codes for all TMajesty supported languages:
 |🇰🇷| Korean | ko |
 |🇱🇻| Latvian | lv |
 |🇱🇹| Lithuanian | lt |
+|🇳🇴| Norwegian | no |
 |🇮🇷🇹🇯🇦🇫| Persian | fa |
 |🇵🇱| Polish | pl |
 |🇵🇹| Portuguese | pt |
@@ -129,6 +130,7 @@ These are all the special codes for all TMajesty supported languages:
 |🇸🇪| Swedish | sv |
 |🇹🇷| Turkish | tr |
 |🇺🇦| Ukrainian | uk |
+|🇵🇰| Urdu | ur |
 |🇻🇳| Vietnamese | vi |
 
 
