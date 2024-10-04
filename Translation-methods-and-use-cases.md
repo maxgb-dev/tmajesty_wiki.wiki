@@ -66,7 +66,7 @@ To list all members with this feature activated, just to type this command:
 
 This is an example of the result of this command:
 <p align="left">
-<img width="35%" height="35%" src="https://tmajesty.xyz/img/auto_user_member_list.png">
+<img width="55%" height="55%" src="https://tmajesty.xyz/img/auto_user_member_list.png">
 </p>
 
 
