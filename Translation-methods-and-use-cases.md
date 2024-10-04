@@ -64,6 +64,10 @@ To list all members with this feature activated, just to type this command:
 | :---        |    
 |```/setup auto-user-list``` | 
 
+This is an example of the result of this command:
+<p align="left">
+<img width="35%" height="35%" src="https://tmajesty.xyz/img/auto_user_member_list.png">
+</p>
 
 
 ## Auto-Translation at Role level (server wide)
