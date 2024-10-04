@@ -58,6 +58,14 @@ To deactivate this feature for a user, just to type this command:
 | :---        |    :----:   | 
 |```/setup auto-off-user``` | ```<user>``` |
 
+To list all members with this feature activated, just to type this command:
+
+| Syntax      | 
+| :---        |    
+|```/setup auto-user-list``` | 
+
+
+
 ## Auto-Translation at Role level (server wide)
 
 This method activates an automatic translation feature for all the user that they are members of a special Role. So every time these kind of users write a message, TMajesty will translate it into the defined target language. This mode is active for users at serverwide level.
